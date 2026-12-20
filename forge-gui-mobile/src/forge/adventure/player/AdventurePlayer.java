@@ -205,7 +205,7 @@ public class AdventurePlayer implements Serializable, SaveFileContent {
 
         setColorIdentity(DeckProxy.getColorIdentity(deck));
 
-        life = maxLife = difficultyData.startingLife;
+        life = maxLife = isCommanderMode() ? 40 : difficultyData.startingLife;
         shards = difficultyData.startingShards;
 
         for (String s : difficultyData.startItems) {
@@ -261,7 +261,7 @@ public class AdventurePlayer implements Serializable, SaveFileContent {
     }
 
     public void updateDifficulty(DifficultyData diff) {
-        maxLife = diff.startingLife + getModifiersMaxLifeBonus();
+        maxLife = (isCommanderMode() ? 40 : diff.startingLife) + getModifiersMaxLifeBonus();
         this.difficultyData.startingShards = diff.startingShards;
         this.difficultyData.startingLife = diff.startingLife;
         this.difficultyData.startingMoney = diff.startingMoney;
