@@ -673,7 +673,7 @@
     "name": "Akroma",
     "sprite": "sprites/enemy/celestial/akroma.atlas",
     "deck": [
-      "decks/boss/akroma.dck"
+      "decks/commander/boss_akroma.dck"
     ],
     "ai": "",
     "boss": true,
@@ -739,7 +739,7 @@
       "IdentityWhite",
       "Akroma"
     ],
-    "gamesPerMatch": 3,
+    "gamesPerMatch": 1,
     "bossInsult": "Enlightenment comes most swiftly at life's end.",
     "bossIntro": "I feed my hatred to the righteous and they join my crusade"
   },
@@ -942,7 +942,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/dragon/ancientsilverdragon.atlas",
     "deck": [
-      "decks/miniboss/bluedragon.dck"
+      "decks/commander/boss_ancient_silver_dragon.dck"
     ],
     "ai": "",
     "boss": true,
@@ -5138,7 +5138,7 @@
     "name": "Chandra",
     "sprite": "sprites/enemy/humanoid/human/shaman/chandra.atlas",
     "deck": [
-      "decks/miniboss/Fire of Kaladesh.dck"
+      "decks/commander/boss_chandra.dck"
     ],
     "ai": "",
     "boss": true,
@@ -5237,7 +5237,7 @@
       "Fire",
       "IdentityRed"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Chandra's Acolyte",
@@ -6399,7 +6399,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/conjurer.atlas",
     "deck": [
-      "decks/miniboss/conjure.dck"
+      "decks/commander/boss_conjurer.dck"
     ],
     "ai": "",
     "boss": true,
@@ -7311,7 +7311,7 @@
     "name": "Dark Enchanter",
     "sprite": "sprites/enemy/humanoid/viashino/dreamwalker.atlas",
     "deck": [
-      "decks/miniboss/darkenchanter.dck"
+      "decks/commander/boss_dark_enchanter.dck"
     ],
     "ai": "",
     "boss": true,
@@ -9904,7 +9904,7 @@
     "name": "Elesh Norn",
     "sprite": "sprites/enemy/aberration/phyrexian/eleshnorn.atlas",
     "deck": [
-      "decks/miniboss/copperhostbrutalizer.dck"
+      "decks/commander/boss_elesh_norn.dck"
     ],
     "ai": "",
     "boss": true,
@@ -10183,7 +10183,7 @@
     "name": "Emrakul",
     "sprite": "sprites/enemy/aberration/emrakul.atlas",
     "deck": [
-      "decks/boss/emrakul.dck"
+      "decks/commander/boss_emrakul.dck"
     ],
     "ai": "",
     "boss": true,
@@ -10269,7 +10269,7 @@
       "Boss",
       "IdentityColorless"
     ],
-    "gamesPerMatch": 3,
+    "gamesPerMatch": 1,
     "bossInsult": "Emrakul never even noticed you. You were nothing more than a passing ripple in her endless hunger.",
     "bossIntro": "Reality warps and tears around a presence far too vast to comprehend. Your thoughts begin to unravel."
   },
@@ -12445,7 +12445,7 @@
     "name": "Garruk",
     "sprite": "sprites/enemy/humanoid/human/shaman/garruk.atlas",
     "deck": [
-      "decks/miniboss/garruk.dck"
+      "decks/commander/boss_garruk.dck"
     ],
     "ai": "",
     "boss": true,
@@ -12529,7 +12529,7 @@
       "IdentityBlack",
       "IdentityGolgari"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Geist",
@@ -12780,7 +12780,7 @@
     "name": "Ghalta",
     "sprite": "sprites/enemy/beast/dinosaur/ghalta.atlas",
     "deck": [
-      "decks/boss/ghalta.dck"
+      "decks/commander/boss_ghalta.dck"
     ],
     "ai": "",
     "boss": true,
@@ -12843,7 +12843,7 @@
       "IdentityGreen",
       "Ghalta"
     ],
-    "gamesPerMatch": 3,
+    "gamesPerMatch": 1,
     "bossInsult": "Extinction suits you.",
     "bossIntro": "A thundering roar calls forth a primeval army."
   },
@@ -15116,7 +15116,7 @@
     "name": "Griselbrand",
     "sprite": "sprites/enemy/fiend/griselbrand.atlas",
     "deck": [
-      "decks/boss/griselbrand.dck"
+      "decks/commander/boss_griselbrand.dck"
     ],
     "ai": "",
     "boss": true,
@@ -15180,7 +15180,7 @@
       "IdentityBlack",
       "Griselbrand"
     ],
-    "gamesPerMatch": 3,
+    "gamesPerMatch": 1,
     "bossInsult": "Kneel. It is the only thing you were ever worthy of doing before me.",
     "bossIntro": "When the power of light fails you, what atrocities might you contemplate to curry favor with darkness?"
   },
@@ -15188,7 +15188,7 @@
     "name": "Grolnok",
     "sprite": "sprites/enemy/aberration/gianttoad.atlas",
     "deck": [
-      "decks/miniboss/frogboss.dck"
+      "decks/commander/boss_grolnok.dck"
     ],
     "ai": "",
     "boss": true,
@@ -15285,13 +15285,13 @@
       "Giant",
       "IdentitySultai"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Guardian Angel",
     "sprite": "sprites/enemy/celestial/akroma.atlas",
     "deck": [
-      "decks/miniboss/angel_rainbow_encounter.dck"
+      "decks/commander/boss_guardian_angel.dck"
     ],
     "ai": "",
     "boss": true,
@@ -17432,7 +17432,7 @@
     "name": "Jace",
     "sprite": "sprites/enemy/humanoid/human/wizard/jace.atlas",
     "deck": [
-      "decks/miniboss/jace.dck"
+      "decks/commander/boss_jace.dck"
     ],
     "ai": "",
     "boss": true,
@@ -17511,7 +17511,7 @@
       "IdentityWhite",
       "IdentityAzorius"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Jellyfish",
@@ -17577,7 +17577,7 @@
     "name": "Jin-Gitaxias",
     "sprite": "sprites/enemy/aberration/phyrexian/jin-gitaxias.atlas",
     "deck": [
-      "decks/miniboss/copperhostbrutalizer.dck"
+      "decks/commander/boss_jin_gitaxias.dck"
     ],
     "ai": "",
     "spawnRate": 0.1,
@@ -17964,7 +17964,7 @@
     "name": "Kiora",
     "sprite": "sprites/enemy/humanoid/merfolk/kiora.atlas",
     "deck": [
-      "decks/miniboss/kiora.dck"
+      "decks/commander/boss_kiora.dck"
     ],
     "ai": "",
     "boss": true,
@@ -18063,7 +18063,7 @@
       "IdentityBlue",
       "IdentitySimic"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Knight",
@@ -18719,7 +18719,7 @@
     "name": "Kozilek",
     "sprite": "sprites/enemy/aberration/eldrazi/kozilek.atlas",
     "deck": [
-      "decks/miniboss/copperhostbrutalizer.dck"
+      "decks/commander/boss_kozilek.dck"
     ],
     "ai": "",
     "spawnRate": 0.1,
@@ -18868,7 +18868,7 @@
     "name": "Lathliss",
     "sprite": "sprites/enemy/dragon/lathiss.atlas",
     "deck": [
-      "decks/boss/lathliss.dck"
+      "decks/commander/boss_lathliss.dck"
     ],
     "ai": "",
     "boss": true,
@@ -18931,7 +18931,7 @@
       "Boss",
       "Lathliss"
     ],
-    "gamesPerMatch": 3,
+    "gamesPerMatch": 1,
     "bossInsult": "Even my hatchlings would have ended you faster.",
     "bossIntro": "If I command it, my children will burn this world to ash."
   },
@@ -19232,7 +19232,7 @@
     "name": "Liliana",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wiz3.atlas",
     "deck": [
-      "decks/miniboss/liliana_zombies.dck"
+      "decks/commander/boss_liliana.dck"
     ],
     "ai": "",
     "boss": true,
@@ -19331,7 +19331,7 @@
       "Death",
       "IdentityBlack"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Liliana's Alchemist",
@@ -19721,7 +19721,7 @@
     "name": "Lorthos",
     "sprite": "sprites/enemy/monstrosity/lorthos.atlas",
     "deck": [
-      "decks/boss/lorthos.dck"
+      "decks/commander/boss_lorthos.dck"
     ],
     "ai": "",
     "boss": true,
@@ -19782,7 +19782,7 @@
       "IdentityBlue",
       "Lorthos"
     ],
-    "gamesPerMatch": 3,
+    "gamesPerMatch": 1,
     "bossInsult": "The deep remembers every failure… and now it remembers you.",
     "bossIntro": "Struggle if you must. The ocean always claims what enters it."
   },
@@ -21572,7 +21572,7 @@
     "name": "Myr Superion",
     "sprite": "sprites/enemy/construct/myr.atlas",
     "deck": [
-      "decks/miniboss/myr_superion.dck"
+      "decks/commander/boss_myr_superion.dck"
     ],
     "ai": "",
     "boss": true,
@@ -21620,7 +21620,7 @@
       "Dungeon",
       "Boss"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Naga Warrior",
@@ -21711,7 +21711,7 @@
     "name": "Nahiri",
     "sprite": "sprites/enemy/humanoid/kor/nahiri.atlas",
     "deck": [
-      "decks/miniboss/nahiri.dck"
+      "decks/commander/boss_nahiri.dck"
     ],
     "ai": "",
     "boss": true,
@@ -22257,7 +22257,7 @@
     "name": "Nissa",
     "sprite": "sprites/enemy/humanoid/elf/nissa.atlas",
     "deck": [
-      "decks/miniboss/copperhostbrutalizer.dck"
+      "decks/commander/boss_nissa.dck"
     ],
     "ai": "",
     "spawnRate": 0.1,
@@ -22469,7 +22469,7 @@
     "name": "Ooze Boss",
     "sprite": "sprites/enemy/ooze/giant_slime.atlas",
     "deck": [
-      "decks/miniboss/ooze_boss.dck"
+      "decks/commander/boss_ooze_boss.dck"
     ],
     "ai": "",
     "boss": true,
@@ -22563,7 +22563,7 @@
       "IdentityBlack",
       "IdentityGolgari"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Orc Brute",
@@ -25508,7 +25508,7 @@
     "name": "Scarecrow Captain",
     "sprite": "sprites/enemy/construct/scarecrow.atlas",
     "deck": [
-      "decks/miniboss/scarecrowcaptain.dck"
+      "decks/commander/boss_scarecrow_captain.dck"
     ],
     "ai": "",
     "boss": true,
@@ -25574,7 +25574,7 @@
       "Leader",
       "IdentityAll"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Scorpion",
@@ -26226,7 +26226,7 @@
     "nameOverride": "Fungus of Slimefoot",
     "sprite": "sprites/enemy/plant/slimefoot.atlas",
     "deck": [
-      "decks/miniboss/slimefoot.dck"
+      "decks/commander/boss_slimefoot.dck"
     ],
     "ai": "",
     "boss": true,
@@ -26317,7 +26317,7 @@
       "IdentityGreen",
       "IdentityGolgari"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Slivdrazi Experiment",
@@ -26407,7 +26407,7 @@
     "name": "Sliver Queen",
     "sprite": "sprites/enemy/aberration/sliver_queen.atlas",
     "deck": [
-      "decks/miniboss/sliver_queen.dck"
+      "decks/commander/boss_sliver_queen.dck"
     ],
     "ai": "",
     "boss": true,
@@ -26457,7 +26457,7 @@
       "Nesting",
       "IdentityAll"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Sliver_Black",
@@ -26738,7 +26738,7 @@
     "name": "Slobad",
     "sprite": "sprites/enemy/humanoid/goblin/slobad.atlas",
     "deck": [
-      "decks/miniboss/slobad.dck"
+      "decks/commander/boss_slobad.dck"
     ],
     "ai": "",
     "boss": true,
@@ -26829,7 +26829,7 @@
       "Loner",
       "IdentityRed"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Snail",
@@ -27018,7 +27018,7 @@
     "name": "Sorin",
     "sprite": "sprites/enemy/undead/sorin.atlas",
     "deck": [
-      "decks/miniboss/sorin.dck"
+      "decks/commander/boss_sorin.dck"
     ],
     "ai": "",
     "boss": true,
@@ -27096,7 +27096,7 @@
       "IdentityBlack",
       "IdentityOrzhov"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Sphinx",
@@ -28018,7 +28018,7 @@
     "name": "Teferi",
     "sprite": "sprites/enemy/humanoid/human/wizard/teferi.atlas",
     "deck": [
-      "decks/miniboss/teferi_boss.dck"
+      "decks/commander/boss_teferi.dck"
     ],
     "ai": "",
     "boss": true,
@@ -28099,14 +28099,14 @@
       "IdentityWhite",
       "IdentityAzorius"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "The Cheff",
     "nameOverride": "Zedruu's Cook",
     "sprite": "sprites/enemy/humanoid/halfling/korred.atlas",
     "deck": [
-      "decks/miniboss/thecheff.dck"
+      "decks/commander/boss_the_cheff.dck"
     ],
     "ai": "",
     "boss": true,
@@ -28225,13 +28225,13 @@
       "Human",
       "Boss"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "The Hydra of Shandalaar",
     "sprite": "sprites/enemy/monstrosity/hydra_large.atlas",
     "deck": [
-      "decks/miniboss/hydraboss.dck"
+      "decks/commander/boss_the_hydra_of_shandalaar.dck"
     ],
     "ai": "",
     "boss": true,
@@ -28277,7 +28277,7 @@
     "name": "Tibalt",
     "sprite": "sprites/enemy/fiend/tibalt.atlas",
     "deck": [
-      "decks/miniboss/tibalt.dck"
+      "decks/commander/boss_tibalt.dck"
     ],
     "ai": "",
     "boss": true,
@@ -28375,7 +28375,7 @@
       "Planeswalker",
       "IdentityRed"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Tiger",
@@ -28521,7 +28521,7 @@
     "name": "Torturer",
     "sprite": "sprites/enemy/humanoid/human/bandit/bandittorturer.atlas",
     "deck": [
-      "decks/miniboss/torturer.dck"
+      "decks/commander/boss_torturer.dck"
     ],
     "ai": "",
     "boss": true,
@@ -28579,7 +28579,7 @@
       "IdentityBlack",
       "Evil"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Treefolk",
@@ -29411,7 +29411,7 @@
     "name": "Urabrask",
     "sprite": "sprites/enemy/aberration/phyrexian/urabrask.atlas",
     "deck": [
-      "decks/miniboss/copperhostbrutalizer.dck"
+      "decks/commander/boss_urabrask.dck"
     ],
     "ai": "",
     "boss": true,
@@ -29494,7 +29494,7 @@
     "name": "Valyx Feaster of Torment",
     "sprite": "sprites/enemy/fiend/valyx.atlas",
     "deck": [
-      "decks/miniboss/valyx.dck"
+      "decks/commander/boss_valyx_feaster_of_torment.dck"
     ],
     "ai": "",
     "boss": true,
@@ -29553,7 +29553,7 @@
       "Unholy",
       "IdentityBlack"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Vampire",
@@ -29960,7 +29960,7 @@
     "name": "Vorinclex",
     "sprite": "sprites/enemy/aberration/phyrexian/vorinclex.atlas",
     "deck": [
-      "decks/miniboss/copperhostbrutalizer.dck"
+      "decks/commander/boss_vorinclex.dck"
     ],
     "ai": "",
     "spawnRate": 0.1,
@@ -30164,7 +30164,7 @@
     "name": "Walter, the Stray Camel",
     "sprite": "sprites/enemy/beast/largemammals/camel.atlas",
     "deck": [
-      "decks/miniboss/walter.dck"
+      "decks/commander/boss_walter_the_stray_camel.dck"
     ],
     "ai": "",
     "boss": true,
@@ -31079,7 +31079,7 @@
     "name": "Wounded Sliver",
     "sprite": "sprites/enemy/aberration/wsliver.atlas",
     "deck": [
-      "decks/boss/sliver_shandalar.dck"
+      "decks/commander/boss_wounded_sliver.dck"
     ],
     "ai": "reckless",
     "boss": true,
@@ -31221,7 +31221,7 @@
     "name": "Xira",
     "sprite": "sprites/enemy/fey/xira.atlas",
     "deck": [
-      "decks/miniboss/xira.dck"
+      "decks/commander/boss_xira.dck"
     ],
     "ai": "",
     "boss": true,
@@ -31318,7 +31318,7 @@
       "IdentityRed",
       "IdentityJund"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Yeti",
@@ -31408,7 +31408,7 @@
     "name": "Zedruu",
     "sprite": "sprites/enemy/humanoid/minotaur/zedru.atlas",
     "deck": [
-      "decks/miniboss/zedruubis.dck"
+      "decks/commander/boss_zedruu.dck"
     ],
     "ai": "",
     "boss": true,
@@ -31488,7 +31488,7 @@
       "Leader",
       "Large"
     ],
-    "gamesPerMatch": 3
+    "gamesPerMatch": 1
   },
   {
     "name": "Zombie",
@@ -31635,7 +31635,7 @@
     "name": "Arzakon",
     "sprite": "sprites/enemy/fiend/scourgemaster.atlas",
     "deck": [
-      "decks/boss/arzakon.dck"
+      "decks/commander/boss_arzakon.dck"
     ],
     "ai": "",
     "boss": true,
@@ -31687,7 +31687,7 @@
       "Boss",
       "Arzakon"
     ],
-    "gamesPerMatch": 3,
+    "gamesPerMatch": 1,
     "bossIntro": "Shandalar was mine once. With the barrier in ruins, it will be mine again.",
     "bossInsult": "Did you think breaking the barrier would free you? It only opened the door for me."
   }

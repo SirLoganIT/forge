@@ -623,7 +623,10 @@ public class DuelScene extends ForgeScene {
             enemyPlayer.setAvatarIndex(enemyAvatarKey + i);
             aiPlayer.setPlayer(enemyPlayer);
             aiPlayer.setTeamNumber(currentEnemy.teamNumber);
-            aiPlayer.setStartingLife(eventData != null ? eventData.eventRules.startingLife : (advPlayer.isCommanderMode() ? 40 : Math.round((float) currentEnemy.life * advPlayer.getDifficulty().enemyLifeFactor)));
+            DifficultyData[] diffs = Config.instance().getConfigData().difficulties;
+            boolean hardestBoss = currentEnemy.boss && advPlayer.getDifficulty().name.equals(diffs[diffs.length - 1].name);
+            int originalLife = Math.round((float) currentEnemy.life * advPlayer.getDifficulty().enemyLifeFactor);
+            aiPlayer.setStartingLife(eventData != null ? eventData.eventRules.startingLife : (advPlayer.isCommanderMode() && !hardestBoss ? 40 : originalLife));
 
             Array<EffectData> equipmentEffects = new Array<>();
             if (eventData != null && eventData.eventRules.allowsItems) {
