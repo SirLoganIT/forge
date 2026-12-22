@@ -3,7 +3,7 @@
     "name": "Abyssal Baron",
     "sprite": "sprites/enemy/fiend/abyssalbaron.atlas",
     "deck": [
-      "decks/standard/demon_swamp.dck"
+      "decks/commander/abyssal_baron.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -67,12 +67,7 @@
     "name": "Adept Black Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wiz2.atlas",
     "deck": [
-      "decks/standard/blackwizard_medium_demonicpact.dck",
-      "decks/standard/blackwizard_medium_fear.dck",
-      "decks/standard/blackwizard_medium_goblins.dck",
-      "decks/standard/blackwizard_easy_artifact.dck",
-      "decks/standard/blackwizard_easy_badmoon.dck",
-      "decks/standard/blackwizard_easy_mill.dck"
+      "decks/commander/adept_black_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -135,13 +130,7 @@
     "name": "Adept Blue Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/blue_wiz2.atlas",
     "deck": [
-      "decks/standard/bluewizard_medium_donate.dck",
-      "decks/standard/bluewizard_medium_dragons.dck",
-      "decks/standard/bluewizard_easy_artifact.dck",
-      "decks/standard/bluewizard_easy_control.dck",
-      "decks/standard/bluewizard_easy_thassa.dck",
-      "decks/standard/bluewizard_medium_midrange.dck",
-      "decks/standard/bluewizard_medium_mill.dck"
+      "decks/commander/adept_blue_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -195,10 +184,7 @@
     "name": "Adept Green Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/green_wiz2.atlas",
     "deck": [
-      "decks/standard/greenwizard_medium_cheatramp.dck",
-      "decks/standard/greenwizard_medium_nissa.dck",
-      "decks/standard/greenwizard_medium_snakes.dck",
-      "decks/standard/greenwizard_medium_trample.dck"
+      "decks/commander/adept_green_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -262,14 +248,7 @@
     "name": "Adept Red Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz2.atlas",
     "deck": [
-      "decks/standard/redwizard_medium_artifact.dck",
-      "decks/standard/redwizard_medium_giant.dck",
-      "decks/standard/redwizard_medium_circleofflame.dck",
-      "decks/standard/redwizard_medium_ralburn.dck",
-      "decks/standard/redwizard_medium_hasteburn.dck",
-      "decks/standard/redwizard_easy_burn.dck",
-      "decks/standard/redwizard_easy_dragons.dck",
-      "decks/standard/redwizard_easy_gauntletofmight.dck"
+      "decks/commander/adept_red_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -334,10 +313,7 @@
     "name": "Adept White Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/white_wiz2.atlas",
     "deck": [
-      "decks/standard/whitewizard_medium_aggro.dck",
-      "decks/standard/whitewizard_medium_basri.dck",
-      "decks/standard/whitewizard_medium_control.dck",
-      "decks/standard/whitewizard_medium_knight.dck"
+      "decks/commander/adept_white_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -404,7 +380,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/dragon/adultgreendragon.atlas",
     "deck": [
-      "decks/standard/greendragon.dck"
+      "decks/commander/adult_green_dragon.dck"
     ],
     "ai": "",
     "flying": true,
@@ -489,7 +465,7 @@
     "name": "Adventurer",
     "sprite": "sprites/enemy/humanoid/swordsman_3.atlas",
     "deck": [
-      "decks/standard/adventurer.dck"
+      "decks/commander/adventurer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -559,7 +535,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/fiend/aerie_guard.atlas",
     "deck": [
-      "decks/standard/aerie_guard.dck"
+      "decks/commander/aerie_guard.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -621,7 +597,7 @@
     "name": "Aether Channeler",
     "sprite": "sprites/enemy/humanoid/human/cleric/monk_3.atlas",
     "deck": [
-      "decks/standard/aether_channeler.dck"
+      "decks/commander/aether_channeler.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -772,7 +748,7 @@
     "nameOverride": "Minotaur Shaman",
     "sprite": "sprites/enemy/humanoid/minotaur/amonkhet_minotaur.atlas",
     "deck": [
-      "decks/standard/amonkhet_minotaur.dck"
+      "decks/commander/amonkhet_minotaur_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -857,7 +833,7 @@
     "name": "Amphin Warrior",
     "sprite": "sprites/enemy/humanoid/amphin/amphin_warrior.atlas",
     "deck": [
-      "decks/standard/amphin_warrior.dck"
+      "decks/commander/amphin_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -911,7 +887,7 @@
     "name": "Ancient Demon",
     "sprite": "sprites/enemy/fiend/demon_5.atlas",
     "deck": [
-      "decks/standard/demon5.dck"
+      "decks/commander/ancient_demon.dck"
     ],
     "ai": "",
     "spawnRate": 0.6,
@@ -1052,7 +1028,7 @@
     "name": "Ancient Vampire",
     "sprite": "sprites/enemy/undead/vampire_4.atlas",
     "deck": [
-      "decks/standard/ancientvampire.dck"
+      "decks/commander/ancient_vampire.dck"
     ],
     "ai": "",
     "flying": true,
@@ -1124,7 +1100,7 @@
     "name": "Angel Overseer",
     "sprite": "sprites/enemy/celestial/angel_2.atlas",
     "deck": [
-      "decks/standard/azoriusangel.dck"
+      "decks/commander/angel_overseer.dck"
     ],
     "ai": "",
     "flying": true,
@@ -1179,7 +1155,7 @@
     "name": "Angel Warrior",
     "sprite": "sprites/enemy/celestial/angelwarrior.atlas",
     "deck": [
-      "decks/standard/angelwarrior.dck"
+      "decks/commander/angel_warrior.dck"
     ],
     "ai": "",
     "flying": true,
@@ -1261,7 +1237,7 @@
     "name": "Angelic Page",
     "sprite": "sprites/enemy/celestial/angel_1.atlas",
     "deck": [
-      "decks/standard/angel.json"
+      "decks/commander/angelic_page.dck"
     ],
     "ai": "",
     "flying": true,
@@ -1328,7 +1304,7 @@
     "nameOverride": "Ape Behemoth",
     "sprite": "sprites/enemy/beast/ape/behemoth.atlas",
     "deck": [
-      "decks/standard/ape.json"
+      "decks/commander/ape.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -1412,11 +1388,7 @@
     "name": "Apprentice Black Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wizard.atlas",
     "deck": [
-      "decks/standard/blackwizard_easy_bog.dck",
-      "decks/standard/blackwizard_easy_humans.dck",
-      "decks/standard/blackwizard_easy_pile.dck",
-      "decks/standard/blackwizard_easy_thrull.dck",
-      "decks/standard/blackwizard_easy.json"
+      "decks/commander/apprentice_black_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -1483,10 +1455,7 @@
     "name": "Apprentice Blue Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/mage.atlas",
     "deck": [
-      "decks/standard/bluewizard_apprentice_1.dck",
-      "decks/standard/bluewizard_apprentice_2.dck",
-      "decks/standard/bluewizard_apprentice_3.dck",
-      "decks/standard/bluewizard_easy.json"
+      "decks/commander/apprentice_blue_wizard.dck"
     ],
     "ai": "",
     "flying": true,
@@ -1556,10 +1525,7 @@
     "name": "Apprentice Green Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/green_wiz1.atlas",
     "deck": [
-      "decks/standard/greenwizard_easy_elf.dck",
-      "decks/standard/greenwizard_easy_enchantment.dck",
-      "decks/standard/greenwizard_easy_vanilla.dck",
-      "decks/standard/greenwizard_easy.json"
+      "decks/commander/apprentice_green_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -1627,11 +1593,7 @@
     "name": "Apprentice Red Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/enchanter.atlas",
     "deck": [
-      "decks/standard/redwizard_easy.json",
-      "decks/standard/redwizard_easy_1.dck",
-      "decks/standard/redwizard_easy_2.dck",
-      "decks/standard/redwizard_apprentice_1.dck",
-      "decks/standard/redwizard_easy_3.dck"
+      "decks/commander/apprentice_red_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -1700,9 +1662,7 @@
     "name": "Apprentice White Wizard",
     "sprite": "sprites/enemy/humanoid/human/cleric/priest.atlas",
     "deck": [
-      "decks/standard/whitewizard_easy_ajani.dck",
-      "decks/standard/whitewizard_easy_wanderer.dck",
-      "decks/standard/whitewizard_easy_angelhuman.dck"
+      "decks/commander/apprentice_white_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -1771,7 +1731,7 @@
     "name": "Arcane Golem",
     "sprite": "sprites/enemy/construct/arcane_golem.atlas",
     "deck": [
-      "decks/standard/jodah.dck"
+      "decks/commander/arcane_golem.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -1845,7 +1805,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/artificer/archaeologist.atlas",
     "deck": [
-      "decks/standard/archaeologist.dck"
+      "decks/commander/archaeologist.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -1898,7 +1858,7 @@
     "nameOverride": "Human Archer",
     "sprite": "sprites/enemy/humanoid/human/archer/archer_2.atlas",
     "deck": [
-      "decks/standard/human_archer.dck"
+      "decks/commander/archer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -1947,7 +1907,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/archer/bowmandefender.atlas",
     "deck": [
-      "decks/standard/archerelite.dck"
+      "decks/commander/archer_elite.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -1992,7 +1952,7 @@
     "name": "Archfiend",
     "sprite": "sprites/enemy/fiend/archfiend.atlas",
     "deck": [
-      "decks/standard/demon_landdestruction.dck"
+      "decks/commander/archfiend.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2057,7 +2017,7 @@
     "name": "Archivist",
     "sprite": "sprites/enemy/humanoid/human/wizard/archivist.atlas",
     "deck": [
-      "decks/standard/archivist.dck"
+      "decks/commander/archivist.dck"
     ],
     "spawnRate": 1,
     "difficulty": 0.1,
@@ -2111,7 +2071,7 @@
     "name": "Archmage",
     "sprite": "sprites/enemy/humanoid/human/wizard/archmage.atlas",
     "deck": [
-      "decks/standard/archmage.dck"
+      "decks/commander/archmage.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2164,7 +2124,7 @@
     "name": "Armadillo",
     "sprite": "sprites/enemy/beast/smallmammals/armadillo.atlas",
     "deck": [
-      "decks/standard/armadillo.dck"
+      "decks/commander/armadillo.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -2225,7 +2185,7 @@
     "name": "Armored Knight",
     "sprite": "sprites/enemy/humanoid/knight.atlas",
     "deck": [
-      "decks/standard/armored_knight.dck"
+      "decks/commander/armored_knight.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2295,7 +2255,7 @@
     "name": "Artifact Warrior",
     "sprite": "sprites/enemy/construct/artifactsoldier.atlas",
     "deck": [
-      "decks/standard/artifactwarrior.dck"
+      "decks/commander/artifact_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2368,7 +2328,7 @@
     "nameOverride": "Forge Devil",
     "sprite": "sprites/enemy/fiend/devil.atlas",
     "deck": [
-      "decks/standard/ashmouth_devil.dck"
+      "decks/commander/ashmouth_devil.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2404,7 +2364,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/elf/deftsorceress.atlas",
     "deck": [
-      "decks/standard/enchantress.dck"
+      "decks/commander/auramancer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2457,7 +2417,7 @@
     "nameOverride": "Dwarven Grunt",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarf_8.atlas",
     "deck": [
-      "decks/standard/axgard_dwarf.dck"
+      "decks/commander/axgard_dwarf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2534,7 +2494,7 @@
     "name": "Badger",
     "sprite": "sprites/enemy/beast/smallmammals/badger.atlas",
     "deck": [
-      "decks/standard/badger.dck"
+      "decks/commander/badger.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -2605,7 +2565,7 @@
     "nameOverride": "Bandit Scavenger",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarf_7.atlas",
     "deck": [
-      "decks/standard/bandit.dck"
+      "decks/commander/bandit.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -2679,8 +2639,7 @@
     "name": "Bandit Archer",
     "sprite": "sprites/enemy/humanoid/human/bandit/banditarcher.atlas",
     "deck": [
-      "decks/standard/banditarcher_blink.dck",
-      "decks/standard/banditarcher_damage.dck"
+      "decks/commander/bandit_archer.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -2758,9 +2717,7 @@
     "name": "Bandit Leader",
     "sprite": "sprites/enemy/humanoid/human/bandit/banditleader.atlas",
     "deck": [
-      "decks/standard/banditleader_bolas.dck",
-      "decks/standard/banditleader_hellbent.dck",
-      "decks/standard/banditleader_rakdos.dck"
+      "decks/commander/bandit_leader.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -2838,9 +2795,7 @@
     "name": "Bandit Scoundrel",
     "sprite": "sprites/enemy/humanoid/human/bandit/bandit.atlas",
     "deck": [
-      "decks/standard/bandit_monor.dck",
-      "decks/standard/bandit_mutate.dck",
-      "decks/standard/bandit_zoo.dck"
+      "decks/commander/bandit_scoundrel.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -2917,7 +2872,7 @@
     "name": "Bandit Slingshot",
     "sprite": "sprites/enemy/humanoid/human/bandit/banditslingshot.atlas",
     "deck": [
-      "decks/standard/banditslingshot_flyers.dck"
+      "decks/commander/bandit_slingshot.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -2994,7 +2949,7 @@
     "name": "Bandit Trapmaster",
     "sprite": "sprites/enemy/humanoid/human/bandit/bandittrapster.atlas",
     "deck": [
-      "decks/standard/bandittrapper_hazezon.dck"
+      "decks/commander/bandit_trapmaster.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3072,7 +3027,7 @@
     "nameOverride": "Human Barbarian",
     "sprite": "sprites/enemy/humanoid/human/barbarian/barbarian.atlas",
     "deck": [
-      "decks/standard/barbarian.dck"
+      "decks/commander/barbarian.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3130,7 +3085,7 @@
     "name": "Bat",
     "sprite": "sprites/enemy/beast/smallmammals/bat.atlas",
     "deck": [
-      "decks/standard/bat.dck"
+      "decks/commander/bat.dck"
     ],
     "ai": "",
     "flying": true,
@@ -3198,7 +3153,7 @@
     "nameOverride": "Brown Bear",
     "sprite": "sprites/enemy/beast/bear/bear.atlas",
     "deck": [
-      "decks/standard/bear.json"
+      "decks/commander/bear.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3271,7 +3226,7 @@
     "nameOverride": "Human Beastmaster",
     "sprite": "sprites/enemy/humanoid/human/warrior/caribou_elite.atlas",
     "deck": [
-      "decks/standard/beastmaster.dck"
+      "decks/commander/beastmaster.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3348,7 +3303,7 @@
     "name": "Beholder",
     "sprite": "sprites/enemy/aberration/beholder.atlas",
     "deck": [
-      "decks/standard/beholder.dck"
+      "decks/commander/beholder.dck"
     ],
     "ai": "",
     "flying": true,
@@ -3424,7 +3379,7 @@
     "nameOverride": "Dwarven Berserker",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarf_5.atlas",
     "deck": [
-      "decks/standard/berserker.json"
+      "decks/commander/berserker.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3463,7 +3418,7 @@
     "name": "Big Zombie",
     "sprite": "sprites/enemy/undead/zombie_2.atlas",
     "deck": [
-      "decks/standard/zombie_bad.json"
+      "decks/commander/big_zombie.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3510,7 +3465,7 @@
     "nameOverride": "Griffin Birdcaller",
     "sprite": "sprites/enemy/monstrosity/griffin_2.atlas",
     "deck": [
-      "decks/standard/bird_blue.json"
+      "decks/commander/bird.dck"
     ],
     "ai": "",
     "flying": true,
@@ -3596,7 +3551,7 @@
     "name": "Black Golem",
     "sprite": "sprites/enemy/construct/golem_black.atlas",
     "deck": [
-      "decks/standard/blackconstruct.dck"
+      "decks/commander/black_golem.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3671,7 +3626,7 @@
     "name": "Bloodgift Demon",
     "sprite": "sprites/enemy/fiend/demon_2.atlas",
     "deck": [
-      "decks/standard/demonwander.dck"
+      "decks/commander/bloodgift_demon.dck"
     ],
     "ai": "",
     "spawnRate": 0.6,
@@ -3730,7 +3685,7 @@
     "name": "Bloodied Skeleton",
     "sprite": "sprites/enemy/undead/bloodiedskeleton.atlas",
     "deck": [
-      "decks/standard/bloodiedskeleton.dck"
+      "decks/commander/bloodied_skeleton.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -3764,7 +3719,7 @@
     "name": "Blue Golem",
     "sprite": "sprites/enemy/construct/golem_blue.atlas",
     "deck": [
-      "decks/standard/blue_golem.dck"
+      "decks/commander/blue_golem.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3840,7 +3795,7 @@
     "name": "Blue Prototype",
     "sprite": "sprites/enemy/construct/prototype_blue.atlas",
     "deck": [
-      "decks/standard/prototype_blue.dck"
+      "decks/commander/blue_prototype.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -3915,9 +3870,7 @@
     "name": "Boar",
     "sprite": "sprites/enemy/beast/smallmammals/boar.atlas",
     "deck": [
-      "decks/standard/boar.json",
-      "decks/standard/boar_gruul.dck",
-      "decks/standard/boar_monogreenlifegain.dck"
+      "decks/commander/boar.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -3990,7 +3943,7 @@
     "name": "Bog Witch",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wiz3.atlas",
     "deck": [
-      "decks/standard/witch.dck"
+      "decks/commander/bog_witch.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4043,7 +3996,7 @@
     "name": "Boggart",
     "sprite": "sprites/enemy/humanoid/goblin/goblin_2.atlas",
     "deck": [
-      "decks/standard/eyeblight.dck"
+      "decks/commander/boggart.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4093,7 +4046,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/dragon/bonedragon.atlas",
     "deck": [
-      "decks/standard/bonedragon.dck"
+      "decks/commander/bone_dragon.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4179,7 +4132,7 @@
     "name": "Bone Golem",
     "sprite": "sprites/enemy/undead/bonegolem.atlas",
     "deck": [
-      "decks/standard/bonegolem.dck"
+      "decks/commander/bone_golem.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4253,7 +4206,7 @@
     "name": "Brain Mole",
     "sprite": "sprites/enemy/monstrosity/brainmole.atlas",
     "deck": [
-      "decks/standard/millwizard.dck"
+      "decks/commander/brain_mole.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4307,7 +4260,7 @@
     "name": "Bull",
     "sprite": "sprites/enemy/beast/barn/bull.atlas",
     "deck": [
-      "decks/standard/bull.dck"
+      "decks/commander/bull.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4377,7 +4330,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/beast/largemammals/camel.atlas",
     "deck": [
-      "decks/standard/camel.dck"
+      "decks/commander/camel.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -4447,7 +4400,7 @@
     "name": "Caracal",
     "sprite": "sprites/enemy/beast/cat/caracal.atlas",
     "deck": [
-      "decks/standard/caracal.dck"
+      "decks/commander/caracal.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -4510,7 +4463,7 @@
     "nameOverride": "Human Raider",
     "sprite": "sprites/enemy/humanoid/human/soldier/cathar.atlas",
     "deck": [
-      "decks/standard/cathar.dck"
+      "decks/commander/cathar.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4596,7 +4549,7 @@
     "name": "Cave Spider",
     "sprite": "sprites/enemy/beast/arachnid/spider_cave.atlas",
     "deck": [
-      "decks/standard/cave_spider.dck"
+      "decks/commander/cave_spider.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4663,7 +4616,7 @@
     "name": "Centaur",
     "sprite": "sprites/enemy/fey/centaur.atlas",
     "deck": [
-      "decks/standard/centaur.json"
+      "decks/commander/centaur.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4698,7 +4651,7 @@
     "name": "Centaur Warrior",
     "sprite": "sprites/enemy/fey/centaur_2.atlas",
     "deck": [
-      "decks/standard/centaur_warrior.dck"
+      "decks/commander/centaur_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -4736,7 +4689,7 @@
     "nameOverride": "Cephalid Mindslaver",
     "sprite": "sprites/enemy/aberration/mindflayer.atlas",
     "deck": [
-      "decks/standard/cephalid.dck"
+      "decks/commander/cephalid.dck"
     ],
     "ai": "",
     "flying": true,
@@ -4832,7 +4785,7 @@
     "name": "Cerodon",
     "sprite": "sprites/enemy/monstrosity/cerodon.atlas",
     "deck": [
-      "decks/standard/cerodon.dck"
+      "decks/commander/cerodon.dck"
     ],
     "ai": "",
     "spawnRate": 0.2,
@@ -4913,10 +4866,7 @@
     "nameOverride": "Challenger",
     "sprite": "sprites/enemy/aberration/challenger.atlas",
     "deck": [
-      "decks/standard/challenger_20_allied_fires.dck",
-      "decks/standard/challenger_20_cavalcade_charge.dck",
-      "decks/standard/challenger_20_final_adventure.dck",
-      "decks/standard/challenger_20_flash_of_ferocity.dck"
+      "decks/commander/challenger_20.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -5007,10 +4957,7 @@
     "nameOverride": "Challenger",
     "sprite": "sprites/enemy/aberration/challenger.atlas",
     "deck": [
-      "decks/standard/challenger_21_azorius_control.dck",
-      "decks/standard/challenger_21_dimir_rogue.dck",
-      "decks/standard/challenger_21_mono-green_stompy.dck",
-      "decks/standard/challenger_21_mono-red_aggro.dck"
+      "decks/commander/challenger_21.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -5101,10 +5048,7 @@
     "nameOverride": "Challenger",
     "sprite": "sprites/enemy/aberration/challenger.atlas",
     "deck": [
-      "decks/standard/challenger_22_dimir_control.dck",
-      "decks/standard/challenger_22_gruul_stompy.dck",
-      "decks/standard/challenger_22_mono_white_aggro.dck",
-      "decks/standard/challenger_22_rakdos_vampires.dck"
+      "decks/commander/challenger_22.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -5299,7 +5243,7 @@
     "name": "Chandra's Acolyte",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz2.atlas",
     "deck": [
-      "decks/standard/chandra1.dck"
+      "decks/commander/chandra_s_acolyte.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -5404,7 +5348,7 @@
     "name": "Chandra's Firestarter",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz3.atlas",
     "deck": [
-      "decks/standard/chandra2.dck"
+      "decks/commander/chandra_s_firestarter.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -5509,7 +5453,7 @@
     "name": "Chandra's Hellhound",
     "sprite": "sprites/enemy/fiend/hellhound_2.atlas",
     "deck": [
-      "decks/standard/hellhound2.dck"
+      "decks/commander/chandra_s_hellhound.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -5613,7 +5557,7 @@
     "name": "Chandra's Immolator",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz2.atlas",
     "deck": [
-      "decks/standard/chandra3.dck"
+      "decks/commander/chandra_s_immolator.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -5718,7 +5662,7 @@
     "name": "Chandra's Lavamancer",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz3.atlas",
     "deck": [
-      "decks/standard/chandra4.dck"
+      "decks/commander/chandra_s_lavamancer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -5823,7 +5767,7 @@
     "name": "Chandra's Pyromancer",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz2.atlas",
     "deck": [
-      "decks/standard/chandra5.dck"
+      "decks/commander/chandra_s_pyromancer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -5928,7 +5872,7 @@
     "name": "Chandra's Scorcher",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz2.atlas",
     "deck": [
-      "decks/standard/chandra6.dck"
+      "decks/commander/chandra_s_scorcher.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -6033,7 +5977,7 @@
     "name": "Chicken",
     "sprite": "sprites/enemy/beast/barn/chicken.atlas",
     "deck": [
-      "decks/standard/chicken.dck"
+      "decks/commander/chicken.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -6081,7 +6025,7 @@
     "name": "Chimera",
     "sprite": "sprites/enemy/aberration/chimera.atlas",
     "deck": [
-      "decks/standard/chimera.dck"
+      "decks/commander/chimera.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -6131,7 +6075,7 @@
     "name": "Clay Golem",
     "sprite": "sprites/enemy/construct/golem_2.atlas",
     "deck": [
-      "decks/standard/golem_good.json"
+      "decks/commander/clay_golem.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -6177,7 +6121,7 @@
     "name": "Cleric",
     "sprite": "sprites/enemy/humanoid/human/cleric/cleric.atlas",
     "deck": [
-      "decks/standard/cleric.json"
+      "decks/commander/cleric.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -6260,7 +6204,7 @@
     "name": "Cloaker",
     "sprite": "sprites/enemy/fiend/cloaker.atlas",
     "deck": [
-      "decks/standard/cloaker.dck"
+      "decks/commander/cloaker.dck"
     ],
     "ai": "",
     "flying": true,
@@ -6333,7 +6277,7 @@
     "name": "Cloud Giant",
     "sprite": "sprites/enemy/giant/godlytitan.atlas",
     "deck": [
-      "decks/standard/cloudgiant.dck"
+      "decks/commander/cloud_giant.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -6393,7 +6337,7 @@
     "name": "Cloud Guardian",
     "sprite": "sprites/enemy/celestial/peerlesssolar.atlas",
     "deck": [
-      "decks/standard/cloudguard.dck"
+      "decks/commander/cloud_guardian.dck"
     ],
     "ai": "",
     "flying": true,
@@ -6570,9 +6514,7 @@
     "nameOverride": "Rustic Construct",
     "sprite": "sprites/enemy/construct/golem_3.atlas",
     "deck": [
-      "decks/standard/artificer.dck",
-      "decks/standard/construct.json",
-      "decks/standard/rustic_construct.dck"
+      "decks/commander/construct.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -6641,7 +6583,7 @@
     "name": "Copper Host Brutalizer",
     "sprite": "sprites/enemy/aberration/phyrexian/copperhostbrutalizer.atlas",
     "deck": [
-      "decks/miniboss/copperhostbrutalizer.dck"
+      "decks/commander/copper_host_brutalizer.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -6720,7 +6662,7 @@
     "name": "Copper Host Infector",
     "sprite": "sprites/enemy/aberration/phyrexian/copperhostinfector.atlas",
     "deck": [
-      "decks/standard/copperhostinfector.json"
+      "decks/commander/copper_host_infector.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -6799,7 +6741,7 @@
     "name": "Corrupted Blue Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/corrupted_bluewiz.atlas",
     "deck": [
-      "decks/standard/bluewiz_corrupted.dck"
+      "decks/commander/corrupted_blue_wizard.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -6852,7 +6794,7 @@
     "name": "Corrupted Cleric",
     "sprite": "sprites/enemy/humanoid/human/cleric/corrupted_cleric.atlas",
     "deck": [
-      "decks/standard/corruptedcleric.dck"
+      "decks/commander/corrupted_cleric.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -6906,7 +6848,7 @@
     "name": "Corrupted Green Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/corrupted_greenwiz.atlas",
     "deck": [
-      "decks/standard/greenmage_corrupted.dck"
+      "decks/commander/corrupted_green_wizard.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -6959,7 +6901,7 @@
     "name": "Corrupted Red Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/corrupted_redwiz.atlas",
     "deck": [
-      "decks/standard/redwiz_corrupted.dck"
+      "decks/commander/corrupted_red_wizard.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -7012,7 +6954,7 @@
     "name": "Cosmic Horror",
     "sprite": "sprites/enemy/monstrosity/cosmic_horror.atlas",
     "deck": [
-      "decks/standard/cosmic_horror.dck"
+      "decks/commander/cosmic_horror.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -7080,8 +7022,7 @@
     "name": "Crab",
     "sprite": "sprites/enemy/beast/ocean/crab.atlas",
     "deck": [
-      "decks/standard/crab.json",
-      "decks/standard/giant_crab.dck"
+      "decks/commander/crab.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -7157,7 +7098,7 @@
     "name": "Criosphinx",
     "sprite": "sprites/enemy/monstrosity/criosphinx.atlas",
     "deck": [
-      "decks/standard/sphinx amonkhet.dck"
+      "decks/commander/criosphinx.dck"
     ],
     "ai": "",
     "flying": true,
@@ -7210,7 +7151,7 @@
     "name": "Crocodile",
     "sprite": "sprites/enemy/beast/reptile/crocodile_water.atlas",
     "deck": [
-      "decks/standard/crocodile.dck"
+      "decks/commander/crocodile.dck"
     ],
     "ai": "",
     "flying": true,
@@ -7260,7 +7201,7 @@
     "name": "Curselord",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wiz2.atlas",
     "deck": [
-      "decks/standard/curselord.dck"
+      "decks/commander/curselord.dck"
     ],
     "ai": "",
     "spawnRate": 0.4,
@@ -7329,7 +7270,7 @@
     "nameOverride": "Youthful Cyclops",
     "sprite": "sprites/enemy/giant/cyclops.atlas",
     "deck": [
-      "decks/standard/cyclops.dck"
+      "decks/commander/cyclops.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -7444,7 +7385,7 @@
     "name": "Dark Knight",
     "sprite": "sprites/enemy/humanoid/human/knight/death_knight.atlas",
     "deck": [
-      "decks/standard/death_knight.dck"
+      "decks/commander/dark_knight.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -7528,7 +7469,7 @@
     "name": "Dark Spirit",
     "sprite": "sprites/enemy/undead/ghost.atlas",
     "deck": [
-      "decks/standard/dark_spirit.dck"
+      "decks/commander/dark_spirit.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -7607,7 +7548,7 @@
     "name": "Dawnhart Witch",
     "sprite": "sprites/enemy/humanoid/human/warlock/dawnhart_witch.atlas",
     "deck": [
-      "decks/standard/dawnhart_witch.dck"
+      "decks/commander/dawnhart_witch.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -7689,7 +7630,7 @@
     "name": "Death Knight",
     "sprite": "sprites/enemy/humanoid/human/knight/death_knight_2.atlas",
     "deck": [
-      "decks/standard/death_knight.dck"
+      "decks/commander/death_knight.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -7774,10 +7715,7 @@
     "name": "Demon",
     "sprite": "sprites/enemy/fiend/demon_3.atlas",
     "deck": [
-      "decks/standard/demon.json",
-      "decks/standard/demonshard.dck",
-      "decks/standard/demonblackred.dck",
-      "decks/standard/demonmonoblack.dck"
+      "decks/commander/demon.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -7875,7 +7813,7 @@
     "name": "Demon of Tibalt",
     "sprite": "sprites/enemy/fiend/cacodaemon.atlas",
     "deck": [
-      "decks/standard/tibalt_demon.dck"
+      "decks/commander/demon_of_tibalt.dck"
     ],
     "ai": "",
     "flying": true,
@@ -7942,7 +7880,7 @@
     "name": "Demoncaller",
     "sprite": "sprites/enemy/fiend/krampus.atlas",
     "deck": [
-      "decks/standard/demoncaller.dck"
+      "decks/commander/demoncaller.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -7996,7 +7934,7 @@
     "name": "Devil",
     "sprite": "sprites/enemy/fiend/imp.atlas",
     "deck": [
-      "decks/standard/devil.json"
+      "decks/commander/devil.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -8051,7 +7989,7 @@
     "name": "Devil of Tibalt",
     "sprite": "sprites/enemy/fiend/implarge.atlas",
     "deck": [
-      "decks/standard/tibalt_devil.dck"
+      "decks/commander/devil_of_tibalt.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -8112,7 +8050,7 @@
     "name": "Dimir Faerie",
     "sprite": "sprites/enemy/fey/pixie_dimir.atlas",
     "deck": [
-      "decks/standard/dimir_faerie.dck"
+      "decks/commander/dimir_faerie.dck"
     ],
     "ai": "",
     "flying": true,
@@ -8190,7 +8128,7 @@
     "nameOverride": "Giant Carnosaur",
     "sprite": "sprites/enemy/beast/dinosaur/ancient_2.atlas",
     "deck": [
-      "decks/standard/dinosaur_w_r.dck"
+      "decks/commander/dinosaur.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -8244,7 +8182,7 @@
     "name": "Dinosaur Elite",
     "sprite": "sprites/enemy/beast/dinosaur/ancient.atlas",
     "deck": [
-      "decks/standard/dinosaurelite.dck"
+      "decks/commander/dinosaur_elite.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -8293,7 +8231,7 @@
     "name": "Disciple of Teferi",
     "sprite": "sprites/enemy/humanoid/human/cleric/monk.atlas",
     "deck": [
-      "decks/standard/disciple_of_teferi.dck"
+      "decks/commander/disciple_of_teferi.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -8371,7 +8309,7 @@
     "name": "Djinn",
     "sprite": "sprites/enemy/elemental/djinn.atlas",
     "deck": [
-      "decks/standard/djinn.json"
+      "decks/commander/djinn.dck"
     ],
     "ai": "",
     "flying": true,
@@ -8455,9 +8393,7 @@
     "name": "Dog",
     "sprite": "sprites/enemy/beast/smallmammals/dog.atlas",
     "deck": [
-      "decks/standard/dog.json",
-      "decks/standard/dog.dck",
-      "decks/standard/dog_w_beginner.dck"
+      "decks/commander/dog.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -8524,7 +8460,7 @@
     "name": "Doppelganger",
     "sprite": "sprites/enemy/undead/doppelganger.atlas",
     "deck": [
-      "decks/standard/mimic.dck"
+      "decks/commander/doppelganger.dck"
     ],
     "copyPlayerDeck": true,
     "ai": "",
@@ -8574,7 +8510,7 @@
     "nameOverride": "Red Dragon",
     "sprite": "sprites/enemy/dragon/dragon.atlas",
     "deck": [
-      "decks/standard/dragon.dck"
+      "decks/commander/dragon.dck"
     ],
     "ai": "",
     "flying": true,
@@ -8659,7 +8595,7 @@
     "name": "Dragonfly",
     "sprite": "sprites/enemy/beast/insect/dragonfly.atlas",
     "deck": [
-      "decks/standard/insect.dck"
+      "decks/commander/dragonfly.dck"
     ],
     "ai": "",
     "flying": true,
@@ -8718,9 +8654,7 @@
     "name": "Drake",
     "sprite": "sprites/enemy/dragon/drake.atlas",
     "deck": [
-      "decks/standard/drake_ur_beginner.dck",
-      "decks/standard/drake_ur_mid.dck",
-      "decks/standard/drake_ur_unfair.dck"
+      "decks/commander/drake.dck"
     ],
     "ai": "",
     "flying": true,
@@ -8804,7 +8738,7 @@
     "name": "Dross Gladiator",
     "sprite": "sprites/enemy/aberration/phyrexian/drossgladiator.atlas",
     "deck": [
-      "decks/standard/drossgladiator.json"
+      "decks/commander/dross_gladiator.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -8884,7 +8818,7 @@
     "name": "Dross Grimnarch",
     "sprite": "sprites/enemy/aberration/phyrexian/drossgrimnarch.atlas",
     "deck": [
-      "decks/standard/drossgrimnarch.dck"
+      "decks/commander/dross_grimnarch.dck"
     ],
     "ai": "",
     "spawnRate": 0.2,
@@ -8966,7 +8900,7 @@
     "name": "Dwarf",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarf_2.atlas",
     "deck": [
-      "decks/standard/dwarf.json"
+      "decks/commander/dwarf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -9053,7 +8987,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarf_3.atlas",
     "deck": [
-      "decks/standard/dwarfdemolisher.dck"
+      "decks/commander/dwarf_demolisher.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -9125,7 +9059,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarf_4.atlas",
     "deck": [
-      "decks/standard/dwarfmercenary.dck"
+      "decks/commander/dwarf_mercenary.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -9209,7 +9143,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarfpilot.atlas",
     "deck": [
-      "decks/standard/dwarfpilot.dck"
+      "decks/commander/dwarf_pilot.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -9283,7 +9217,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarflarge.atlas",
     "deck": [
-      "decks/standard/dwarf_whitecastle.dck"
+      "decks/commander/dwarf_warlord.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -9335,7 +9269,7 @@
     "name": "Earth Elemental",
     "sprite": "sprites/enemy/elemental/earthelemental.atlas",
     "deck": [
-      "decks/standard/earth_elemental.dck"
+      "decks/commander/earth_elemental.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -9382,7 +9316,7 @@
     "name": "Efreet",
     "sprite": "sprites/enemy/elemental/efreet_2.atlas",
     "deck": [
-      "decks/standard/efreet.dck"
+      "decks/commander/efreet.dck"
     ],
     "ai": "",
     "flying": true,
@@ -9420,7 +9354,7 @@
     "nameOverride": "Faerie Trickster",
     "sprite": "sprites/enemy/fey/pixie.atlas",
     "deck": [
-      "decks/standard/eldraine_faerie.dck"
+      "decks/commander/eldraine_faerie.dck"
     ],
     "ai": "",
     "flying": true,
@@ -9506,7 +9440,7 @@
     "nameOverride": "Fair Knight",
     "sprite": "sprites/enemy/humanoid/paladin_2.atlas",
     "deck": [
-      "decks/standard/eldraine_knight.dck"
+      "decks/commander/eldraine_knight.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -9591,7 +9525,7 @@
     "name": "Eldrazi",
     "sprite": "sprites/enemy/aberration/eldrazi/eldrazi.atlas",
     "deck": [
-      "decks/standard/eldrazi.dck"
+      "decks/commander/eldrazi.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -9683,7 +9617,7 @@
     "name": "Eldrazi Devastator",
     "sprite": "sprites/enemy/aberration/eldrazi/eldrazi_large.atlas",
     "deck": [
-      "decks/standard/eldrazilarge.dck"
+      "decks/commander/eldrazi_devastator.dck"
     ],
     "ai": "",
     "flying": true,
@@ -9777,7 +9711,7 @@
     "name": "Eldrazi Floater",
     "sprite": "sprites/enemy/aberration/eldrazi/eldrazi_2.atlas",
     "deck": [
-      "decks/standard/eldrazilarge.dck"
+      "decks/commander/eldrazi_floater.dck"
     ],
     "ai": "",
     "flying": true,
@@ -9873,7 +9807,7 @@
     "nameOverride": "Air Elemental",
     "sprite": "sprites/enemy/elemental/crystalelemental.atlas",
     "deck": [
-      "decks/standard/elemental_air.dck"
+      "decks/commander/elemental.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -9918,7 +9852,7 @@
     "name": "Elephant",
     "sprite": "sprites/enemy/beast/largemammals/elephant.atlas",
     "deck": [
-      "decks/standard/elephant.json"
+      "decks/commander/elephant.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -10053,7 +9987,7 @@
     "name": "Elf",
     "sprite": "sprites/enemy/humanoid/elf/druid.atlas",
     "deck": [
-      "decks/standard/elf_bad.json"
+      "decks/commander/elf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -10099,7 +10033,7 @@
     "name": "Elf Vagabond",
     "sprite": "sprites/enemy/humanoid/elf/druid_2.atlas",
     "deck": [
-      "decks/standard/elfvagabond.dck"
+      "decks/commander/elf_vagabond.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -10131,7 +10065,7 @@
     "name": "Elf warrior",
     "sprite": "sprites/enemy/humanoid/elf/hunter.atlas",
     "deck": [
-      "decks/standard/elf_mid.json"
+      "decks/commander/elf_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -10177,7 +10111,7 @@
     "name": "Elk",
     "sprite": "sprites/enemy/beast/largemammals/deer_2.atlas",
     "deck": [
-      "decks/standard/elk.dck"
+      "decks/commander/elk.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -10344,7 +10278,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/artificer/esper_artificer.atlas",
     "deck": [
-      "decks/standard/esper_artificer.dck"
+      "decks/commander/esper_artificer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -10447,7 +10381,7 @@
     "name": "Evil Wall",
     "sprite": "sprites/enemy/construct/wall.atlas",
     "deck": [
-      "decks/standard/hiddenwall.dck"
+      "decks/commander/evil_wall.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -10511,7 +10445,7 @@
     "name": "Eye",
     "sprite": "sprites/enemy/aberration/eye.atlas",
     "deck": [
-      "decks/standard/eye.dck"
+      "decks/commander/eye.dck"
     ],
     "ai": "",
     "flying": true,
@@ -10581,7 +10515,7 @@
     "name": "Faerie",
     "sprite": "sprites/enemy/fey/pixie_2.atlas",
     "deck": [
-      "decks/standard/faerie.json"
+      "decks/commander/faerie.dck"
     ],
     "ai": "",
     "flying": true,
@@ -10655,7 +10589,7 @@
     "name": "Faerie Dragon",
     "sprite": "sprites/enemy/fey/faerie_dragon.atlas",
     "deck": [
-      "decks/standard/faeriedragon.dck"
+      "decks/commander/faerie_dragon.dck"
     ],
     "ai": "",
     "flying": true,
@@ -10739,7 +10673,7 @@
     "name": "Falcon",
     "sprite": "sprites/enemy/beast/bird/falcon.atlas",
     "deck": [
-      "decks/standard/falcon_w.dck"
+      "decks/commander/falcon.dck"
     ],
     "ai": "",
     "flying": true,
@@ -10789,7 +10723,7 @@
     "name": "Falcon-headed Aven Warrior",
     "sprite": "sprites/enemy/humanoid/aven/falconheadedaven.atlas",
     "deck": [
-      "decks/standard/amonkhet_aven_w.dck"
+      "decks/commander/falcon_headed_aven_warrior.dck"
     ],
     "ai": "",
     "flying": true,
@@ -10875,7 +10809,7 @@
     "name": "Fallen Angel",
     "sprite": "sprites/enemy/celestial/fallen_angel.atlas",
     "deck": [
-      "decks/standard/fallen_angel.dck"
+      "decks/commander/fallen_angel.dck"
     ],
     "ai": "",
     "flying": true,
@@ -10957,7 +10891,7 @@
     "name": "False Knight",
     "sprite": "sprites/enemy/humanoid/human/knight/false_knight.atlas",
     "deck": [
-      "decks/standard/death_knight.dck"
+      "decks/commander/false_knight.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11040,7 +10974,7 @@
     "name": "False Monk",
     "sprite": "sprites/enemy/humanoid/human/warlock/false_monk.atlas",
     "deck": [
-      "decks/standard/cultist.dck"
+      "decks/commander/false_monk.dck"
     ],
     "spawnRate": 1,
     "difficulty": 0.1,
@@ -11120,7 +11054,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/peasant/farmer.atlas",
     "deck": [
-      "decks/standard/farmer.dck"
+      "decks/commander/farmer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11206,7 +11140,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/dragon/firedragon.atlas",
     "deck": [
-      "decks/standard/firedragon.dck"
+      "decks/commander/fire_dragon.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11283,7 +11217,7 @@
     "name": "Fire Elemental",
     "sprite": "sprites/enemy/elemental/fireelemental.atlas",
     "deck": [
-      "decks/standard/fire_elemental.dck"
+      "decks/commander/fire_elemental.dck"
     ],
     "ai": "",
     "flying": true,
@@ -11366,7 +11300,7 @@
     "name": "Fire Giant",
     "sprite": "sprites/enemy/giant/firegiant.atlas",
     "deck": [
-      "decks/standard/firegiant.dck"
+      "decks/commander/fire_giant.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11439,7 +11373,7 @@
     "name": "Flame Elemental",
     "sprite": "sprites/enemy/elemental/magmaelemental.atlas",
     "deck": [
-      "decks/standard/flame_elemental.dck"
+      "decks/commander/flame_elemental.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11520,7 +11454,7 @@
     "name": "Flesh Abomination",
     "sprite": "sprites/enemy/monstrosity/flesh_horror.atlas",
     "deck": [
-      "decks/standard/flesh_horror.dck"
+      "decks/commander/flesh_abomination.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -11588,7 +11522,7 @@
     "name": "Flying Witch",
     "sprite": "sprites/enemy/humanoid/human/warlock/flyingwitch.atlas",
     "deck": [
-      "decks/standard/witch.dck"
+      "decks/commander/flying_witch.dck"
     ],
     "ai": "",
     "flying": true,
@@ -11652,7 +11586,7 @@
     "name": "Fog Trap",
     "sprite": "sprites/enemy/aberration/mimic.atlas",
     "deck": [
-      "decks/standard/turbofog.dck"
+      "decks/commander/fog_trap.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11735,7 +11669,7 @@
     "name": "Forest Giant",
     "sprite": "sprites/enemy/giant/forestgiant.atlas",
     "deck": [
-      "decks/standard/foresttitan.dck"
+      "decks/commander/forest_giant.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11808,8 +11742,7 @@
     "name": "Fox",
     "sprite": "sprites/enemy/beast/smallmammals/fox.atlas",
     "deck": [
-      "decks/standard/fox.json",
-      "decks/standard/fox_greenwhite.dck"
+      "decks/commander/fox.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -11872,7 +11805,7 @@
     "name": "Frog",
     "sprite": "sprites/enemy/beast/amphibian/frog.atlas",
     "deck": [
-      "decks/standard/frog.json"
+      "decks/commander/frog.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -11939,7 +11872,7 @@
     "name": "Froghemoth",
     "sprite": "sprites/enemy/aberration/froghemoth.atlas",
     "deck": [
-      "decks/standard/froghemoth.dck"
+      "decks/commander/froghemoth.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -11998,7 +11931,7 @@
     "name": "Frost Titan",
     "sprite": "sprites/enemy/giant/titan.atlas",
     "deck": [
-      "decks/standard/frost_titan.dck"
+      "decks/commander/frost_titan.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -12085,7 +12018,7 @@
     "name": "Fungus",
     "sprite": "sprites/enemy/plant/fungus.atlas",
     "deck": [
-      "decks/standard/fungus.json"
+      "decks/commander/fungus.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -12171,7 +12104,7 @@
     "name": "Furnace Goblin",
     "sprite": "sprites/enemy/aberration/phyrexian/furnacegoblin.atlas",
     "deck": [
-      "decks/standard/furnacegoblin.json"
+      "decks/commander/furnace_goblin.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -12251,7 +12184,7 @@
     "name": "Furnace Tormentor",
     "sprite": "sprites/enemy/aberration/phyrexian/furnacetormentor.atlas",
     "deck": [
-      "decks/standard/furnacetormentor.dck"
+      "decks/commander/furnace_tormentor.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -12334,7 +12267,7 @@
     "nameOverride": "Obsidian Gargoyle",
     "sprite": "sprites/enemy/construct/gargoyle.atlas",
     "deck": [
-      "decks/standard/gargoyle.json"
+      "decks/commander/gargoyle.dck"
     ],
     "ai": "",
     "flying": true,
@@ -12425,7 +12358,7 @@
     "nameOverride": "Granite Gargoyle",
     "sprite": "sprites/enemy/construct/gargoyle_2.atlas",
     "deck": [
-      "decks/standard/gargoyle.dck"
+      "decks/commander/gargoyle_2.dck"
     ],
     "ai": "",
     "flying": true,
@@ -12602,7 +12535,7 @@
     "name": "Geist",
     "sprite": "sprites/enemy/undead/ghost.atlas",
     "deck": [
-      "decks/standard/ghost_blue.dck"
+      "decks/commander/geist.dck"
     ],
     "ai": "",
     "flying": true,
@@ -12678,7 +12611,7 @@
     "name": "Geistmage",
     "sprite": "sprites/enemy/humanoid/human/wizard/geistmage.atlas",
     "deck": [
-      "decks/standard/geistmage.dck"
+      "decks/commander/geistmage.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -12761,7 +12694,7 @@
     "name": "Geonid Death-Cap",
     "sprite": "sprites/enemy/aberration/geonid.atlas",
     "deck": [
-      "decks/standard/geonid.dck"
+      "decks/commander/geonid_death_cap.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -12919,7 +12852,7 @@
     "nameOverride": "Haunting Apparition",
     "sprite": "sprites/enemy/undead/ghost_2.atlas",
     "deck": [
-      "decks/standard/ghost.json"
+      "decks/commander/ghost.dck"
     ],
     "ai": "",
     "flying": true,
@@ -13003,7 +12936,7 @@
     "name": "Ghoul",
     "sprite": "sprites/enemy/undead/ghoul.atlas",
     "deck": [
-      "decks/standard/ghoul.dck"
+      "decks/commander/ghoul.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13039,7 +12972,7 @@
     "name": "Ghoul Gravecaller",
     "sprite": "sprites/enemy/undead/ghoullarge.atlas",
     "deck": [
-      "decks/standard/ghoulgravecrawler.dck"
+      "decks/commander/ghoul_gravecaller.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -13097,7 +13030,7 @@
     "name": "Giant Cyclops",
     "sprite": "sprites/enemy/giant/cyclops_large.atlas",
     "deck": [
-      "decks/standard/luckyminotaur.dck"
+      "decks/commander/giant_cyclops.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13160,7 +13093,7 @@
     "name": "Giant Fly",
     "sprite": "sprites/enemy/beast/insect/giantfly.atlas",
     "deck": [
-      "decks/standard/insect.dck"
+      "decks/commander/giant_fly.dck"
     ],
     "ai": "",
     "flying": true,
@@ -13220,7 +13153,7 @@
     "name": "Giant Panda",
     "sprite": "sprites/enemy/beast/bear/giantpanda.atlas",
     "deck": [
-      "decks/standard/giantpanda.dck"
+      "decks/commander/giant_panda.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -13294,7 +13227,7 @@
     "name": "Giant Spider",
     "sprite": "sprites/enemy/beast/arachnid/spider_purple.atlas",
     "deck": [
-      "decks/standard/spider_token.dck"
+      "decks/commander/giant_spider.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13331,7 +13264,7 @@
     "name": "Gitaxian Scientist",
     "sprite": "sprites/enemy/aberration/phyrexian/gitaxianscientist.atlas",
     "deck": [
-      "decks/standard/gitaxianscientist.dck"
+      "decks/commander/gitaxian_scientist.dck"
     ],
     "ai": "",
     "spawnRate": 0.6,
@@ -13414,7 +13347,7 @@
     "name": "Gitaxian Underling",
     "sprite": "sprites/enemy/aberration/phyrexian/gitaxianunderling.atlas",
     "deck": [
-      "decks/standard/gitaxianunderling.json"
+      "decks/commander/gitaxian_underling.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -13495,7 +13428,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/warrior/gladiator.atlas",
     "deck": [
-      "decks/standard/gladiator.dck"
+      "decks/commander/gladiator.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13550,7 +13483,7 @@
     "nameOverride": "Goblin Worker",
     "sprite": "sprites/enemy/humanoid/goblin/goblin.atlas",
     "deck": [
-      "decks/standard/goblin_warrior_easy.dck"
+      "decks/commander/goblin.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13606,7 +13539,7 @@
     "name": "Goblin Artificer",
     "sprite": "sprites/enemy/humanoid/goblin/goblin_bomber.atlas",
     "deck": [
-      "decks/standard/goblin_artificer.dck"
+      "decks/commander/goblin_artificer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13680,7 +13613,7 @@
     "name": "Goblin Chief",
     "sprite": "sprites/enemy/humanoid/goblin/wolf_rider_2.atlas",
     "deck": [
-      "decks/standard/goblin_chief_medium.dck"
+      "decks/commander/goblin_chief.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13732,7 +13665,7 @@
     "name": "Goblin Fanatic",
     "sprite": "sprites/enemy/humanoid/goblin/goblin_3.atlas",
     "deck": [
-      "decks/standard/goblin_fanatic.dck"
+      "decks/commander/goblin_fanatic.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13784,7 +13717,7 @@
     "name": "Goblin King",
     "sprite": "sprites/enemy/humanoid/goblin/goblinking.atlas",
     "deck": [
-      "decks/standard/goblinking.dck"
+      "decks/commander/goblin_king.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13844,7 +13777,7 @@
     "name": "Goblin Pack",
     "sprite": "sprites/enemy/humanoid/goblin/goblin_group.atlas",
     "deck": [
-      "decks/standard/goblin_bad.json"
+      "decks/commander/goblin_pack.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13907,7 +13840,7 @@
     "name": "Goblin Rager",
     "sprite": "sprites/enemy/humanoid/goblin/goblin_2.atlas",
     "deck": [
-      "decks/standard/goblinrager.dck"
+      "decks/commander/goblin_rager.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13939,7 +13872,7 @@
     "name": "Goblin Stalker",
     "sprite": "sprites/enemy/humanoid/goblin/goblin_4.atlas",
     "deck": [
-      "decks/standard/evilgoblin.dck"
+      "decks/commander/goblin_stalker.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -13989,7 +13922,7 @@
     "name": "Goblin Warrior",
     "sprite": "sprites/enemy/humanoid/goblin/wolf_rider.atlas",
     "deck": [
-      "decks/standard/goblin_mid.json"
+      "decks/commander/goblin_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14040,8 +13973,7 @@
     "nameOverride": "Rusted Golem",
     "sprite": "sprites/enemy/construct/golem.atlas",
     "deck": [
-      "decks/standard/golem.json",
-      "decks/standard/rustic_golem.dck"
+      "decks/commander/golem.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -14092,9 +14024,7 @@
     "name": "Golem Sentinel",
     "sprite": "sprites/enemy/construct/golem_4.atlas",
     "deck": [
-      "decks/standard/golem_sentinel.dck",
-      "decks/standard/golem_sentinel_2.dck",
-      "decks/standard/golem_sentinel_3.dck"
+      "decks/commander/golem_sentinel.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14143,7 +14073,7 @@
     "name": "Golgari Elf",
     "sprite": "sprites/enemy/humanoid/elf/elf_golgari.atlas",
     "deck": [
-      "decks/standard/elf_golgari.dck"
+      "decks/commander/golgari_elf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14212,7 +14142,7 @@
     "name": "Golgari Fungus",
     "sprite": "sprites/enemy/plant/fungus_golgari.atlas",
     "deck": [
-      "decks/standard/fungus_golgari.dck"
+      "decks/commander/golgari_fungus.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14274,7 +14204,7 @@
     "name": "Golgari Treefolk",
     "sprite": "sprites/enemy/plant/treant_golgari.atlas",
     "deck": [
-      "decks/standard/treefolk_golgari.dck"
+      "decks/commander/golgari_treefolk.dck"
     ],
     "spawnRate": 1,
     "difficulty": 0.2,
@@ -14359,7 +14289,7 @@
     "name": "Gorgon",
     "sprite": "sprites/enemy/monstrosity/gorgone.atlas",
     "deck": [
-      "decks/standard/gorgon.dck"
+      "decks/commander/gorgon.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14444,7 +14374,7 @@
     "nameOverride": "Gorgon Sculptor",
     "sprite": "sprites/enemy/monstrosity/gorgonen.atlas",
     "deck": [
-      "decks/standard/gorgon_2.dck"
+      "decks/commander/gorgon_2.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14528,7 +14458,7 @@
     "name": "Gorilla",
     "sprite": "sprites/enemy/beast/ape/gorilla.atlas",
     "deck": [
-      "decks/standard/gorilla.dck"
+      "decks/commander/gorilla.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14610,7 +14540,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/giant/gravetitan.atlas",
     "deck": [
-      "decks/standard/gravetitan.dck"
+      "decks/commander/grave_titan.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14674,7 +14604,7 @@
     "name": "Graven Revenant",
     "sprite": "sprites/enemy/undead/graverevenant.atlas",
     "deck": [
-      "decks/standard/giralfgisa.dck"
+      "decks/commander/graven_revenant.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14753,7 +14683,7 @@
     "name": "Greater Sandwurm",
     "sprite": "sprites/enemy/monstrosity/sandwurm2.atlas",
     "deck": [
-      "decks/standard/sandwurm.dck"
+      "decks/commander/greater_sandwurm.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14796,7 +14726,7 @@
     "name": "Greater Zombie",
     "sprite": "sprites/enemy/undead/zombie.atlas",
     "deck": [
-      "decks/standard/zombie_greater.dck"
+      "decks/commander/greater_zombie.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14866,7 +14796,7 @@
     "nameOverride": "Giant Green Basilisk",
     "sprite": "sprites/enemy/monstrosity/basilisk.atlas",
     "deck": [
-      "decks/standard/beast_green.json"
+      "decks/commander/green_beast.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -14949,7 +14879,7 @@
     "name": "Green Golem",
     "sprite": "sprites/enemy/construct/golem_green.atlas",
     "deck": [
-      "decks/standard/greengolem.dck"
+      "decks/commander/green_golem.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -15025,7 +14955,7 @@
     "name": "Green Prototype",
     "sprite": "sprites/enemy/construct/prototype_green.atlas",
     "deck": [
-      "decks/standard/prototype_green.dck"
+      "decks/commander/green_prototype.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -15100,7 +15030,7 @@
     "name": "Griffin",
     "sprite": "sprites/enemy/monstrosity/griffin.atlas",
     "deck": [
-      "decks/standard/griffin.json"
+      "decks/commander/griffin.dck"
     ],
     "ai": "",
     "flying": true,
@@ -15395,7 +15325,7 @@
     "name": "Harpy",
     "sprite": "sprites/enemy/monstrosity/harpy.atlas",
     "deck": [
-      "decks/standard/harpy.dck"
+      "decks/commander/harpy.dck"
     ],
     "ai": "",
     "flying": true,
@@ -15479,7 +15409,7 @@
     "nameOverride": "Harpy Crone",
     "sprite": "sprites/enemy/monstrosity/harpy_2.atlas",
     "deck": [
-      "decks/standard/harpy_2.dck"
+      "decks/commander/harpy_2.dck"
     ],
     "ai": "",
     "flying": true,
@@ -15564,7 +15494,7 @@
     "name": "Heart-Piercer Manticore",
     "sprite": "sprites/enemy/monstrosity/heartpiercer_manticore.atlas",
     "deck": [
-      "decks/standard/manticore.dck"
+      "decks/commander/heart_piercer_manticore.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -15646,7 +15576,7 @@
     "name": "Hedgehog",
     "sprite": "sprites/enemy/beast/smallmammals/hedgehog.atlas",
     "deck": [
-      "decks/standard/hedgehog.dck"
+      "decks/commander/hedgehog.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -15703,7 +15633,7 @@
     "name": "Hellhound",
     "sprite": "sprites/enemy/fiend/hellhound_2.atlas",
     "deck": [
-      "decks/standard/hellhound.dck"
+      "decks/commander/hellhound.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -15789,7 +15719,7 @@
     "name": "Hellion",
     "sprite": "sprites/enemy/monstrosity/sandwurm.atlas",
     "deck": [
-      "decks/standard/hellion.dck"
+      "decks/commander/hellion.dck"
     ],
     "ai": "",
     "spawnRate": 0.2,
@@ -15837,7 +15767,7 @@
     "name": "Hermit Crab",
     "sprite": "sprites/enemy/beast/ocean/hermitcrab.atlas",
     "deck": [
-      "decks/standard/hermitcrab.dck"
+      "decks/commander/hermit_crab.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -15895,7 +15825,7 @@
     "name": "Hidden Bush",
     "sprite": "sprites/enemy/plant/hiddenbush.atlas",
     "deck": [
-      "decks/standard/plant.dck"
+      "decks/commander/hidden_bush.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -15946,7 +15876,7 @@
     "name": "Hidden Snake",
     "sprite": "sprites/enemy/beast/reptile/cobradungeon.atlas",
     "deck": [
-      "decks/standard/snake.json"
+      "decks/commander/hidden_snake.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -15996,7 +15926,7 @@
     "name": "High Cultist",
     "sprite": "sprites/enemy/humanoid/human/warlock/high_cultist.atlas",
     "deck": [
-      "decks/standard/cultist.dck"
+      "decks/commander/high_cultist.dck"
     ],
     "spawnRate": 1,
     "difficulty": 0.1,
@@ -16075,7 +16005,7 @@
     "name": "High Elf",
     "sprite": "sprites/enemy/humanoid/elf/druid_2.atlas",
     "deck": [
-      "decks/standard/elf_good.json"
+      "decks/commander/high_elf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16124,7 +16054,7 @@
     "name": "High Vampire",
     "sprite": "sprites/enemy/undead/vampire_2.atlas",
     "deck": [
-      "decks/standard/vampire.json"
+      "decks/commander/high_vampire.dck"
     ],
     "ai": "",
     "flying": true,
@@ -16211,7 +16141,7 @@
     "nameOverride": "Giant Bull Hippo",
     "sprite": "sprites/enemy/beast/largemammals/hippo.atlas",
     "deck": [
-      "decks/standard/hippo.dck"
+      "decks/commander/hippo.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16259,7 +16189,7 @@
     "name": "Holy Apparition",
     "sprite": "sprites/enemy/celestial/seraphim.atlas",
     "deck": [
-      "decks/standard/seraphim.dck"
+      "decks/commander/holy_apparition.dck"
     ],
     "ai": "",
     "spawnRate": 0.2,
@@ -16325,7 +16255,7 @@
     "name": "Holy Paladin",
     "sprite": "sprites/enemy/humanoid/human/knight/paladin_large.atlas",
     "deck": [
-      "decks/standard/holypaladin.dck"
+      "decks/commander/holy_paladin.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16384,7 +16314,7 @@
     "nameOverride": "Homarid Explorer",
     "sprite": "sprites/enemy/monstrosity/homarid.atlas",
     "deck": [
-      "decks/standard/homarid.dck"
+      "decks/commander/homarid.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -16446,7 +16376,7 @@
     "nameOverride": "Monstrous Leech",
     "sprite": "sprites/enemy/aberration/leech_2.atlas",
     "deck": [
-      "decks/standard/horror.dck"
+      "decks/commander/horror.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16530,7 +16460,7 @@
     "name": "Horror of Tibalt",
     "sprite": "sprites/enemy/fiend/akaname.atlas",
     "deck": [
-      "decks/standard/tibalt_horror.dck"
+      "decks/commander/horror_of_tibalt.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16579,7 +16509,7 @@
     "name": "Horse",
     "sprite": "sprites/enemy/beast/horse/horseblack.atlas",
     "deck": [
-      "decks/standard/horse.dck"
+      "decks/commander/horse.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16637,7 +16567,7 @@
     "nameOverride": "Human Horseman",
     "sprite": "sprites/enemy/humanoid/human/knight/cavalier_2.atlas",
     "deck": [
-      "decks/standard/horsemanship.dck"
+      "decks/commander/horseman.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16685,7 +16615,7 @@
     "name": "Hulking Brute",
     "sprite": "sprites/enemy/undead/hulkingbrute.atlas",
     "deck": [
-      "decks/standard/hulkingbrute.dck"
+      "decks/commander/hulking_brute.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16754,7 +16684,7 @@
     "nameOverride": "Human Footsoldier",
     "sprite": "sprites/enemy/humanoid/human/soldier/pikeman.atlas",
     "deck": [
-      "decks/standard/human_bad.json"
+      "decks/commander/human.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16801,7 +16731,7 @@
     "name": "Human Bard",
     "sprite": "sprites/enemy/humanoid/human/bard/humanbard.atlas",
     "deck": [
-      "decks/standard/humanbard.dck"
+      "decks/commander/human_bard.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16849,7 +16779,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/knight/braveknight.atlas",
     "deck": [
-      "decks/standard/humanelite.dck"
+      "decks/commander/human_captain.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16902,7 +16832,7 @@
     "nameOverride": "Legionnaire",
     "sprite": "sprites/enemy/humanoid/human/soldier/legionite.atlas",
     "deck": [
-      "decks/standard/human_good.json"
+      "decks/commander/human_elite.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -16949,7 +16879,7 @@
     "nameOverride": "Human Guard",
     "sprite": "sprites/enemy/humanoid/human/soldier/swordsman.atlas",
     "deck": [
-      "decks/standard/human_mid.json"
+      "decks/commander/human_guard.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -17002,7 +16932,7 @@
     "name": "Human Looter",
     "sprite": "sprites/enemy/humanoid/human/peasant/peasant2.atlas",
     "deck": [
-      "decks/standard/peasantrole.dck"
+      "decks/commander/human_looter.dck"
     ],
     "ai": "",
     "spawnRate": 0.6,
@@ -17056,7 +16986,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/swordsman_3.atlas",
     "deck": [
-      "decks/standard/humanmercenary.dck"
+      "decks/commander/human_mercenary.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -17139,7 +17069,7 @@
     "name": "Hydra",
     "sprite": "sprites/enemy/monstrosity/hydra.atlas",
     "deck": [
-      "decks/standard/hydra.json"
+      "decks/commander/hydra.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -17186,7 +17116,7 @@
     "name": "Ibis",
     "sprite": "sprites/enemy/beast/bird/ibis.atlas",
     "deck": [
-      "decks/standard/bird_gu.dck"
+      "decks/commander/ibis.dck"
     ],
     "ai": "",
     "flying": true,
@@ -17241,7 +17171,7 @@
     "name": "Ibis-headed Aven Warrior",
     "sprite": "sprites/enemy/humanoid/aven/ibisheadedaven.atlas",
     "deck": [
-      "decks/standard/amonkhet_aven_u.dck"
+      "decks/commander/ibis_headed_aven_warrior.dck"
     ],
     "ai": "",
     "flying": true,
@@ -17327,7 +17257,7 @@
     "name": "Ice Elemental",
     "sprite": "sprites/enemy/elemental/iceelemental2.atlas",
     "deck": [
-      "decks/standard/ice_elemental.dck"
+      "decks/commander/ice_elemental.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -17367,7 +17297,7 @@
     "name": "Illusionist",
     "sprite": "sprites/enemy/humanoid/human/wizard/blue_wiz2.atlas",
     "deck": [
-      "decks/standard/illusion.dck"
+      "decks/commander/illusionist.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -17418,7 +17348,7 @@
     "name": "Immersturm Demon",
     "sprite": "sprites/enemy/fiend/devil_2.atlas",
     "deck": [
-      "decks/standard/immersturm_demon.dck"
+      "decks/commander/immersturm_demon.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -17587,7 +17517,7 @@
     "name": "Jellyfish",
     "sprite": "sprites/enemy/beast/ocean/jellyfish.atlas",
     "deck": [
-      "decks/standard/jellyfish.dck"
+      "decks/commander/jellyfish.dck"
     ],
     "ai": "",
     "flying": true,
@@ -17730,7 +17660,7 @@
     "name": "Juggernaut",
     "sprite": "sprites/enemy/construct/juggernaut.atlas",
     "deck": [
-      "decks/standard/juggernaut.dck"
+      "decks/commander/juggernaut.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -17801,8 +17731,7 @@
     "name": "Kavu",
     "sprite": "sprites/enemy/monstrosity/kavu.atlas",
     "deck": [
-      "decks/standard/kavu.dck",
-      "decks/standard/kavu_domain.dck"
+      "decks/commander/kavu.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -17894,7 +17823,7 @@
     "nameOverride": "Human Raider",
     "sprite": "sprites/enemy/humanoid/human/knight/cavalier.atlas",
     "deck": [
-      "decks/standard/mardu.dck"
+      "decks/commander/khan.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -17979,7 +17908,7 @@
     "name": "Khenra Warrior",
     "sprite": "sprites/enemy/humanoid/khenra/jackalwarrior.atlas",
     "deck": [
-      "decks/standard/jackal.dck"
+      "decks/commander/khenra_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -18141,7 +18070,7 @@
     "nameOverride": "Human Knight",
     "sprite": "sprites/enemy/humanoid/human/knight/paladin.atlas",
     "deck": [
-      "decks/standard/knight.json"
+      "decks/commander/knight.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18187,7 +18116,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/knight/cavalier_2.atlas",
     "deck": [
-      "decks/standard/knightmercenary.dck"
+      "decks/commander/knight_mercenary.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18271,7 +18200,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/kobold/kobolddragoncaller.atlas",
     "deck": [
-      "decks/standard/kobolddragoncaller.dck"
+      "decks/commander/kobold_dragoncaller.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18338,7 +18267,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/kobold/koboldpyromancer.atlas",
     "deck": [
-      "decks/standard/pyromancer.dck"
+      "decks/commander/kobold_pyromancer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18405,7 +18334,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/kobold/koboldshaman.atlas",
     "deck": [
-      "decks/standard/roshnakhtheroic.dck"
+      "decks/commander/kobold_shaman.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18471,7 +18400,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/kobold/koboldslinger.atlas",
     "deck": [
-      "decks/standard/kobold.dck"
+      "decks/commander/kobold_slinger.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18538,7 +18467,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/kobold/koboldtrapmaster.atlas",
     "deck": [
-      "decks/standard/koboldtrapmaster.dck"
+      "decks/commander/kobold_trapmaster.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18604,7 +18533,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/kobold/koboldwarrior.atlas",
     "deck": [
-      "decks/standard/kobold.dck"
+      "decks/commander/kobold_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18668,7 +18597,7 @@
     "name": "Kobold Worker",
     "sprite": "sprites/enemy/humanoid/kobold/koboldworker.atlas",
     "deck": [
-      "decks/standard/koboldworker.dck"
+      "decks/commander/kobold_worker.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18733,7 +18662,7 @@
     "name": "Kor Warrior",
     "sprite": "sprites/enemy/humanoid/kor/mineguard.atlas",
     "deck": [
-      "decks/standard/kor_warrior.dck"
+      "decks/commander/kor_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -18873,7 +18802,7 @@
     "name": "Ladybug",
     "sprite": "sprites/enemy/beast/insect/ladybug.atlas",
     "deck": [
-      "decks/standard/ladybug.dck"
+      "decks/commander/ladybug.dck"
     ],
     "ai": "",
     "flying": true,
@@ -19010,7 +18939,7 @@
     "name": "Leonin Warrior",
     "sprite": "sprites/enemy/humanoid/leonin/lion.atlas",
     "deck": [
-      "decks/standard/leoninwarrior.dck"
+      "decks/commander/leonin_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19061,7 +18990,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/leonin/lion_2.atlas",
     "deck": [
-      "decks/standard/leoninswordsmith.dck"
+      "decks/commander/leonin_weaponmaster.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19117,7 +19046,7 @@
     "name": "Lich",
     "sprite": "sprites/enemy/undead/lich_2.atlas",
     "deck": [
-      "decks/standard/lich.dck"
+      "decks/commander/lich.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19199,7 +19128,7 @@
     "name": "Lightning Elemental",
     "sprite": "sprites/enemy/elemental/lightningelemental.atlas",
     "deck": [
-      "decks/standard/lightning_elemental.dck"
+      "decks/commander/lightning_elemental.dck"
     ],
     "ai": "",
     "flying": true,
@@ -19408,7 +19337,7 @@
     "name": "Liliana's Alchemist",
     "sprite": "sprites/enemy/humanoid/human/wizard/dimir_wiz.atlas",
     "deck": [
-      "decks/standard/dimir_ninja.dck"
+      "decks/commander/liliana_s_alchemist.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19489,7 +19418,7 @@
     "name": "Liliana's Herbalist",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wizard.atlas",
     "deck": [
-      "decks/standard/lilianas_herbalist.dck"
+      "decks/commander/liliana_s_herbalist.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19570,7 +19499,7 @@
     "name": "Lion",
     "sprite": "sprites/enemy/beast/cat/lion.atlas",
     "deck": [
-      "decks/standard/lion.dck"
+      "decks/commander/lion.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -19632,7 +19561,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/elf/shaman.atlas",
     "deck": [
-      "decks/standard/loamspeaker.dck"
+      "decks/commander/loamspeaker.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19713,7 +19642,7 @@
     "name": "Lord Pestilence",
     "sprite": "sprites/enemy/undead/pestilencelord.atlas",
     "deck": [
-      "decks/standard/trap.dck"
+      "decks/commander/lord_pestilence.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19861,7 +19790,7 @@
     "name": "Maelstrom Angel",
     "sprite": "sprites/enemy/celestial/maelstrom_angel.atlas",
     "deck": [
-      "decks/standard/maelstromangel.dck"
+      "decks/commander/maelstrom_angel.dck"
     ],
     "ai": "",
     "flying": true,
@@ -19917,7 +19846,7 @@
     "name": "Mageripper",
     "sprite": "sprites/enemy/monstrosity/mageripper.atlas",
     "deck": [
-      "decks/standard/mageripper.dck"
+      "decks/commander/mageripper.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -19970,7 +19899,7 @@
     "name": "Magma Elemental",
     "sprite": "sprites/enemy/elemental/magmaelemental.atlas",
     "deck": [
-      "decks/standard/magma_elemental.dck"
+      "decks/commander/magma_elemental.dck"
     ],
     "ai": "",
     "flying": true,
@@ -20075,7 +20004,7 @@
     "name": "Magma Fire Elemental",
     "sprite": "sprites/enemy/elemental/magmafireelemental.atlas",
     "deck": [
-      "decks/standard/magma_elemental.dck"
+      "decks/commander/magma_fire_elemental.dck"
     ],
     "ai": "",
     "flying": true,
@@ -20138,10 +20067,7 @@
     "name": "Master Black Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wiz3.atlas",
     "deck": [
-      "decks/standard/blackwizard_hard_gravepact.dck",
-      "decks/standard/blackwizard_hard_knight.dck",
-      "decks/standard/blackwizard_hard_liliana.dck",
-      "decks/standard/blackwizard_hard_sacrifice.dck"
+      "decks/commander/master_black_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -20191,10 +20117,7 @@
     "name": "Master Blue Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/mage_2.atlas",
     "deck": [
-      "decks/standard/bluewizard_hard_control.dck",
-      "decks/standard/bluewizard_hard_tempo.dck",
-      "decks/standard/bluewizard_hard_artifact.dck",
-      "decks/standard/bluewizard_hard_bounce.dck"
+      "decks/commander/master_blue_wizard.dck"
     ],
     "ai": "",
     "flying": true,
@@ -20246,9 +20169,7 @@
     "name": "Master Green Wizard",
     "sprite": "sprites/enemy/humanoid/elf/green_wiz3.atlas",
     "deck": [
-      "decks/standard/greenwizard_hard_ramp.dck",
-      "decks/standard/greenwizard_hard_rampbis.dck",
-      "decks/standard/greenwizard_hard_sapproling.dck"
+      "decks/commander/master_green_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -20299,10 +20220,7 @@
     "name": "Master Red Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/red_wiz3.atlas",
     "deck": [
-      "decks/standard/redwizard_hard_burn.dck",
-      "decks/standard/redwizard_hard_dragons.dck",
-      "decks/standard/redwizard_hard_fight.dck",
-      "decks/standard/redwizard_hard_lavaaxe.dck"
+      "decks/commander/master_red_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -20354,11 +20272,7 @@
     "name": "Master White Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/white_wiz3.atlas",
     "deck": [
-      "decks/standard/whitewizard_hard_humility.dck",
-      "decks/standard/whitewizard_hard_hatebears.dck",
-      "decks/standard/whitewizard_hard_humansoldier.dck",
-      "decks/standard/whitewizard_hard_armaggedon.dck",
-      "decks/standard/whitewizard_hard_enchantments.dck"
+      "decks/commander/master_white_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -20410,7 +20324,7 @@
     "nameOverride": "Merfolk Raider",
     "sprite": "sprites/enemy/elemental/waterelemental.atlas",
     "deck": [
-      "decks/standard/merfolk_bad.json"
+      "decks/commander/merfolk.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -20459,7 +20373,7 @@
     "name": "Merfolk Avatar",
     "sprite": "sprites/enemy/elemental/iceelemental.atlas",
     "deck": [
-      "decks/standard/merfolk_good.json"
+      "decks/commander/merfolk_avatar.dck"
     ],
     "ai": "",
     "flying": true,
@@ -20511,7 +20425,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/merfolk/naga.atlas",
     "deck": [
-      "decks/standard/merfolk_elite.dck"
+      "decks/commander/merfolk_elite.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -20601,7 +20515,7 @@
     "name": "Merfolk Fighter",
     "sprite": "sprites/enemy/humanoid/merfolk/merfolk.atlas",
     "deck": [
-      "decks/standard/merfolk_lords.dck"
+      "decks/commander/merfolk_fighter.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -20661,7 +20575,7 @@
     "name": "Merfolk Lord",
     "sprite": "sprites/enemy/humanoid/merfolk/merfolk_lord.atlas",
     "deck": [
-      "decks/standard/merfolk_lord2.dck"
+      "decks/commander/merfolk_lord.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -20722,7 +20636,7 @@
     "name": "Merfolk Soldier",
     "sprite": "sprites/enemy/humanoid/merfolk/mermaid.atlas",
     "deck": [
-      "decks/standard/merfolk_v_goblins.dck"
+      "decks/commander/merfolk_soldier.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -20773,7 +20687,7 @@
     "nameOverride": "Merfolk Warrior",
     "sprite": "sprites/enemy/elemental/airelemental.atlas",
     "deck": [
-      "decks/standard/merfolk_mid.json"
+      "decks/commander/merfolk_warrior.dck"
     ],
     "ai": "",
     "flying": true,
@@ -20823,7 +20737,7 @@
     "name": "Metallic Sliver",
     "sprite": "sprites/enemy/aberration/sliver_black.atlas",
     "deck": [
-      "decks/standard/sliver_metallicsliver.dck"
+      "decks/commander/metallic_sliver.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -20873,7 +20787,7 @@
     "name": "Mighty Djinn",
     "sprite": "sprites/enemy/elemental/genie.atlas",
     "deck": [
-      "decks/standard/mighty_djinn.dck"
+      "decks/commander/mighty_djinn.dck"
     ],
     "ai": "",
     "flying": true,
@@ -20923,7 +20837,7 @@
     "name": "Mimic",
     "sprite": "sprites/enemy/aberration/mimic.atlas",
     "deck": [
-      "decks/standard/mimic.dck"
+      "decks/commander/mimic.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -21007,7 +20921,7 @@
     "name": "Mindclaw Shaman",
     "sprite": "sprites/enemy/humanoid/viashino/dreamwalker.atlas",
     "deck": [
-      "decks/standard/mindclaw_shaman.dck"
+      "decks/commander/mindclaw_shaman.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -21095,7 +21009,7 @@
     "name": "Minor Demon",
     "sprite": "sprites/enemy/fiend/demon_4.atlas",
     "deck": [
-      "decks/standard/demon4.dck"
+      "decks/commander/minor_demon.dck"
     ],
     "ai": "",
     "flying": true,
@@ -21150,10 +21064,7 @@
     "nameOverride": "Minotaur Warrior",
     "sprite": "sprites/enemy/humanoid/minotaur/minotaur.atlas",
     "deck": [
-      "decks/standard/minotaur.json",
-      "decks/standard/minotaurblackredmadness.dck",
-      "decks/standard/minotaurmid.dck",
-      "decks/standard/minotaurmonored.dck"
+      "decks/commander/minotaur.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -21237,7 +21148,7 @@
     "name": "Minotaur Flayer",
     "sprite": "sprites/enemy/fiend/warden_2.atlas",
     "deck": [
-      "decks/standard/minotaur.dck"
+      "decks/commander/minotaur_flayer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -21323,7 +21234,7 @@
     "name": "Minotaur Warcaller",
     "sprite": "sprites/enemy/humanoid/minotaur/minotaurlarge.atlas",
     "deck": [
-      "decks/standard/minotaur_monored_castle.dck"
+      "decks/commander/minotaur_warcaller.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -21382,7 +21293,7 @@
     "name": "Monk",
     "sprite": "sprites/enemy/humanoid/human/cleric/monk.atlas",
     "deck": [
-      "decks/standard/monk.json"
+      "decks/commander/monk.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -21464,7 +21375,7 @@
     "name": "Monkey",
     "sprite": "sprites/enemy/beast/ape/monkey_small.atlas",
     "deck": [
-      "decks/standard/ragavan.dck"
+      "decks/commander/monkey.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -21545,7 +21456,7 @@
     "name": "Mountain Ogre",
     "sprite": "sprites/enemy/monstrosity/ogre_large.atlas",
     "deck": [
-      "decks/standard/ogre_large.dck"
+      "decks/commander/mountain_ogre.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -21602,7 +21513,7 @@
     "name": "Mummy",
     "sprite": "sprites/enemy/undead/mummy.atlas",
     "deck": [
-      "decks/standard/mummy.dck"
+      "decks/commander/mummy.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -21715,7 +21626,7 @@
     "name": "Naga Warrior",
     "sprite": "sprites/enemy/humanoid/naga/nagawarrior.atlas",
     "deck": [
-      "decks/standard/nagawarrior.dck"
+      "decks/commander/naga_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -21884,7 +21795,7 @@
     "name": "Naked Mole Rat",
     "sprite": "sprites/enemy/beast/smallmammals/nakedmolerat.atlas",
     "deck": [
-      "decks/standard/shrinemole.dck"
+      "decks/commander/naked_mole_rat.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -21941,7 +21852,7 @@
     "name": "Nantuko Guard",
     "sprite": "sprites/enemy/humanoid/nantuko/deadlymantis.atlas",
     "deck": [
-      "decks/standard/nantuko_morpher.dck"
+      "decks/commander/nantuko_guard.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -22033,7 +21944,7 @@
     "name": "Necrogoyf",
     "sprite": "sprites/enemy/monstrosity/shardsoul_slayer.atlas",
     "deck": [
-      "decks/standard/necrogoyf.dck"
+      "decks/commander/necrogoyf.dck"
     ],
     "ai": "",
     "flying": true,
@@ -22092,7 +22003,7 @@
     "name": "Necromancer",
     "sprite": "sprites/enemy/humanoid/human/wizard/black_wiz2.atlas",
     "deck": [
-      "decks/standard/reanimator.dck"
+      "decks/commander/necromancer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -22150,7 +22061,7 @@
     "name": "Nezumi Leader",
     "sprite": "sprites/enemy/humanoid/nezumi/nezumi_berserker.atlas",
     "deck": [
-      "decks/standard/rat_leader.dck"
+      "decks/commander/nezumi_leader.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -22214,7 +22125,7 @@
     "name": "Nezumi Ninja",
     "sprite": "sprites/enemy/humanoid/nezumi/nezumi_ninja.atlas",
     "deck": [
-      "decks/standard/humanoidrat.dck"
+      "decks/commander/nezumi_ninja.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -22278,7 +22189,7 @@
     "name": "Nightmare",
     "sprite": "sprites/enemy/fiend/nightmare.atlas",
     "deck": [
-      "decks/standard/nightmare.dck"
+      "decks/commander/nightmare.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -22429,7 +22340,7 @@
     "name": "Octopus",
     "sprite": "sprites/enemy/beast/ocean/octopus.atlas",
     "deck": [
-      "decks/standard/octopus.dck"
+      "decks/commander/octopus.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -22491,10 +22402,7 @@
     "name": "Ooze",
     "sprite": "sprites/enemy/ooze/ooze.atlas",
     "deck": [
-      "decks/standard/ooze.json",
-      "decks/standard/ooze_greenblackred.dck",
-      "decks/standard/ooze_monogreen.dck",
-      "decks/standard/ooze_greenblue.dck"
+      "decks/commander/ooze.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -22662,7 +22570,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/orc/orc_brute.atlas",
     "deck": [
-      "decks/standard/orc_brute.dck"
+      "decks/commander/orc_brute.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -22719,7 +22627,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/orc/orc_hunter.atlas",
     "deck": [
-      "decks/standard/orc_hunter.dck"
+      "decks/commander/orc_hunter.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -22776,7 +22684,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/orc/orc_warrior.atlas",
     "deck": [
-      "decks/standard/orc_warrior.dck"
+      "decks/commander/orc_warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -22832,7 +22740,7 @@
     "name": "Orthodoxy Angel",
     "sprite": "sprites/enemy/aberration/phyrexian/phyrexianangel.atlas",
     "deck": [
-      "decks/standard/phyrexianangel.dck"
+      "decks/commander/orthodoxy_angel.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -22913,7 +22821,7 @@
     "name": "Orthodoxy Duelist",
     "sprite": "sprites/enemy/aberration/phyrexian/phyrexianduelist.atlas",
     "deck": [
-      "decks/standard/phyrexianduelist.json"
+      "decks/commander/orthodoxy_duelist.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -22994,7 +22902,7 @@
     "name": "Orzhov Cleric",
     "sprite": "sprites/enemy/humanoid/human/cleric/cleric_orzhov.atlas",
     "deck": [
-      "decks/standard/cleric_orzhov.dck"
+      "decks/commander/orzhov_cleric.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -23079,7 +22987,7 @@
     "name": "Owl",
     "sprite": "sprites/enemy/beast/bird/owl.atlas",
     "deck": [
-      "decks/standard/owl.dck"
+      "decks/commander/owl.dck"
     ],
     "ai": "",
     "flying": true,
@@ -23148,7 +23056,7 @@
     "name": "Parrot",
     "sprite": "sprites/enemy/beast/bird/parrot.atlas",
     "deck": [
-      "decks/standard/parrot.dck"
+      "decks/commander/parrot.dck"
     ],
     "ai": "",
     "flying": true,
@@ -23216,7 +23124,7 @@
     "name": "Penguin",
     "sprite": "sprites/enemy/beast/polar/penguin.atlas",
     "deck": [
-      "decks/standard/penguin.dck"
+      "decks/commander/penguin.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -23288,7 +23196,7 @@
     "name": "Penguin Elite",
     "sprite": "sprites/enemy/beast/polar/penguinlarge.atlas",
     "deck": [
-      "decks/standard/penguinelite.dck"
+      "decks/commander/penguin_elite.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -23362,7 +23270,7 @@
     "name": "Pharaoh",
     "sprite": "sprites/enemy/undead/pharaoh.atlas",
     "deck": [
-      "decks/standard/pharaoh.dck"
+      "decks/commander/pharaoh.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -23420,7 +23328,7 @@
     "name": "Phoenix",
     "sprite": "sprites/enemy/elemental/phoenix.atlas",
     "deck": [
-      "decks/standard/phoenix.dck"
+      "decks/commander/phoenix.dck"
     ],
     "ai": "",
     "flying": true,
@@ -23527,7 +23435,7 @@
     "name": "Pirate",
     "sprite": "sprites/enemy/humanoid/human/rogue/pirate.atlas",
     "deck": [
-      "decks/standard/pirate.dck"
+      "decks/commander/pirate.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -23609,7 +23517,7 @@
     "nameOverride": "Buccaneer",
     "sprite": "sprites/enemy/humanoid/human/rogue/pirate2.atlas",
     "deck": [
-      "decks/standard/pirate2.dck"
+      "decks/commander/pirate_2.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -23690,7 +23598,7 @@
     "nameOverride": "Plunderer",
     "sprite": "sprites/enemy/humanoid/human/rogue/pirate3.atlas",
     "deck": [
-      "decks/standard/pirate3.dck"
+      "decks/commander/pirate_3.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -23771,7 +23679,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/rogue/pirate_captain.atlas",
     "deck": [
-      "decks/standard/pirate_captain.dck"
+      "decks/commander/pirate_captain.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -23846,7 +23754,7 @@
     "nameOverride": "Pirate Captain",
     "sprite": "sprites/enemy/humanoid/human/rogue/pirate3.atlas",
     "deck": [
-      "decks/standard/pirate_captain_2.dck"
+      "decks/commander/pirate_captain_2.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -23926,7 +23834,7 @@
     "name": "Plague Rat Swarm",
     "sprite": "sprites/enemy/beast/smallmammals/wildratpoison.atlas",
     "deck": [
-      "decks/standard/rat_poisonrat.dck"
+      "decks/commander/plague_rat_swarm.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -23991,7 +23899,7 @@
     "name": "Plaguelord",
     "sprite": "sprites/enemy/undead/zombiepoisoner.atlas",
     "deck": [
-      "decks/standard/zombiepoisoner.dck"
+      "decks/commander/plaguelord.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -24063,8 +23971,7 @@
     "name": "Plant",
     "sprite": "sprites/enemy/plant/plant.atlas",
     "deck": [
-      "decks/standard/plant.json",
-      "decks/standard/plant.dck"
+      "decks/commander/plant.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -24125,7 +24032,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/beast/reptile/snake_cobra.atlas",
     "deck": [
-      "decks/standard/poisonoussnake.dck"
+      "decks/commander/poisonous_snake.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -24196,7 +24103,7 @@
     "name": "Polar Bear",
     "sprite": "sprites/enemy/beast/polar/polarbear.atlas",
     "deck": [
-      "decks/standard/polarbear.dck"
+      "decks/commander/polar_bear.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -24269,7 +24176,7 @@
     "name": "Porcupine",
     "sprite": "sprites/enemy/beast/smallmammals/porcupine.atlas",
     "deck": [
-      "decks/standard/porcupine.dck"
+      "decks/commander/porcupine.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -24326,7 +24233,7 @@
     "name": "Priest Fanatic",
     "sprite": "sprites/enemy/humanoid/human/cleric/fanatic_priest.atlas",
     "deck": [
-      "decks/standard/fanaticpriest.dck"
+      "decks/commander/priest_fanatic.dck"
     ],
     "ai": "",
     "spawnRate": 0.2,
@@ -24385,7 +24292,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/human/shaman/pyromancer.atlas",
     "deck": [
-      "decks/standard/pyromancer.dck"
+      "decks/commander/pyromancer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -24439,7 +24346,7 @@
     "name": "Raccoon",
     "sprite": "sprites/enemy/beast/smallmammals/raccoon.atlas",
     "deck": [
-      "decks/standard/enchantment_aggro.dck"
+      "decks/commander/raccoon.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -24497,7 +24404,7 @@
     "name": "Rakdos Devil",
     "sprite": "sprites/enemy/fiend/juggler.atlas",
     "deck": [
-      "decks/standard/rakdos_devil.dck"
+      "decks/commander/rakdos_devil.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -24537,7 +24444,7 @@
     "name": "Rakdos Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/rakdos_wiz.atlas",
     "deck": [
-      "decks/standard/rakdos_vamps.dck"
+      "decks/commander/rakdos_wizard.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -24617,7 +24524,7 @@
     "name": "Raptor",
     "sprite": "sprites/enemy/beast/dinosaur/dinosaur_raptor.atlas",
     "deck": [
-      "decks/standard/dinosaur_rw_enrage.dck"
+      "decks/commander/raptor.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -24675,7 +24582,7 @@
     "name": "Raven",
     "sprite": "sprites/enemy/beast/bird/raven.atlas",
     "deck": [
-      "decks/standard/raven.dck"
+      "decks/commander/raven.dck"
     ],
     "ai": "",
     "flying": true,
@@ -24748,7 +24655,7 @@
     "name": "Reassembling Skeleton",
     "sprite": "sprites/enemy/undead/skeleton.atlas",
     "deck": [
-      "decks/standard/reassemblingskeleton.dck"
+      "decks/commander/reassembling_skeleton.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -24790,7 +24697,7 @@
     "name": "Recruiter Sliver",
     "sprite": "sprites/enemy/aberration/sliver_black.atlas",
     "deck": [
-      "decks/standard/sliver_recruitersliver.dck"
+      "decks/commander/recruiter_sliver.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -24844,7 +24751,7 @@
     "nameOverride": "Giant Red Basilisk",
     "sprite": "sprites/enemy/monstrosity/basilisk_2.atlas",
     "deck": [
-      "decks/standard/beast_red.json"
+      "decks/commander/red_beast.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -24885,7 +24792,7 @@
     "name": "Rhino",
     "sprite": "sprites/enemy/beast/largemammals/rhino.atlas",
     "deck": [
-      "decks/standard/rhino.dck"
+      "decks/commander/rhino.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -24947,7 +24854,7 @@
     "name": "Rogue",
     "sprite": "sprites/enemy/humanoid/human/rogue/rogue.atlas",
     "deck": [
-      "decks/standard/rogue.json"
+      "decks/commander/rogue.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -24988,7 +24895,7 @@
     "name": "Royal King",
     "sprite": "sprites/enemy/humanoid/human/knight/king_large.atlas",
     "deck": [
-      "decks/standard/whiteking.dck"
+      "decks/commander/royal_king.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -25046,7 +24953,7 @@
     "name": "Royal Sentinel",
     "sprite": "sprites/enemy/undead/royalsentinel.atlas",
     "deck": [
-      "decks/standard/trap.dck"
+      "decks/commander/royal_sentinel.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -25126,7 +25033,7 @@
     "name": "Runelord",
     "sprite": "sprites/enemy/humanoid/human/wizard/runescribe.atlas",
     "deck": [
-      "decks/standard/runelord.dck"
+      "decks/commander/runelord.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -25193,7 +25100,7 @@
     "name": "Sand Ghoul",
     "sprite": "sprites/enemy/undead/sandghoul.atlas",
     "deck": [
-      "decks/standard/sandghoul.dck"
+      "decks/commander/sand_ghoul.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -25272,7 +25179,7 @@
     "name": "Sand Golem",
     "sprite": "sprites/enemy/elemental/sandelemental.atlas",
     "deck": [
-      "decks/standard/sandgolem.dck"
+      "decks/commander/sand_golem.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -25319,7 +25226,7 @@
     "name": "Satyr",
     "sprite": "sprites/enemy/fey/satyr.atlas",
     "deck": [
-      "decks/standard/satyr.dck"
+      "decks/commander/satyr.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -25403,7 +25310,7 @@
     "name": "Satyr Grove Guardian",
     "sprite": "sprites/enemy/fey/satyr_2.atlas",
     "deck": [
-      "decks/standard/satyr_hard.dck"
+      "decks/commander/satyr_grove_guardian.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -25487,7 +25394,7 @@
     "name": "Scarab",
     "sprite": "sprites/enemy/beast/insect/scarab.atlas",
     "deck": [
-      "decks/standard/scarab.dck"
+      "decks/commander/scarab.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -25542,7 +25449,7 @@
     "name": "Scarecrow",
     "sprite": "sprites/enemy/construct/scarecrow.atlas",
     "deck": [
-      "decks/standard/scarecrow.dck"
+      "decks/commander/scarecrow.dck"
     ],
     "ai": "",
     "flying": true,
@@ -25673,7 +25580,7 @@
     "name": "Scorpion",
     "sprite": "sprites/enemy/beast/arachnid/scorpion.atlas",
     "deck": [
-      "decks/standard/scorpion.dck"
+      "decks/commander/scorpion.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -25734,8 +25641,7 @@
     "name": "Scourgemaster",
     "sprite": "sprites/enemy/fiend/scourgemaster.atlas",
     "deck": [
-      "decks/standard/demon_hellbent.dck",
-      "decks/standard/demon_humansac.dck"
+      "decks/commander/scourgemaster.dck"
     ],
     "ai": "",
     "flying": true,
@@ -25803,7 +25709,7 @@
     "name": "Sea Monster",
     "sprite": "sprites/enemy/aberration/leech_2.atlas",
     "deck": [
-      "decks/standard/sea_monster.dck"
+      "decks/commander/sea_monster.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -25884,7 +25790,7 @@
     "name": "Shade",
     "sprite": "sprites/enemy/undead/shade.atlas",
     "deck": [
-      "decks/standard/shade.dck"
+      "decks/commander/shade.dck"
     ],
     "ai": "",
     "flying": true,
@@ -25955,7 +25861,7 @@
     "name": "Shaman",
     "sprite": "sprites/enemy/humanoid/elf/shaman_2.atlas",
     "deck": [
-      "decks/standard/shaman.json"
+      "decks/commander/shaman.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26040,7 +25946,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/humanoid/viashino/pikelizard.atlas",
     "deck": [
-      "decks/standard/shamanelite.dck"
+      "decks/commander/shaman_of_zedruu.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26124,8 +26030,7 @@
     "name": "Simic Wizard",
     "sprite": "sprites/enemy/humanoid/viashino/lizardwizard.atlas",
     "deck": [
-      "decks/standard/simicwizard_intruderalarm.dck",
-      "decks/standard/simicwizard_evolve.dck"
+      "decks/commander/simic_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -26189,7 +26094,7 @@
     "name": "Skeleton",
     "sprite": "sprites/enemy/undead/skeleton.atlas",
     "deck": [
-      "decks/standard/skeleton.dck"
+      "decks/commander/skeleton.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26227,7 +26132,7 @@
     "name": "Skeleton Champion",
     "sprite": "sprites/enemy/undead/skeleton_2.atlas",
     "deck": [
-      "decks/standard/skeleton_champion.dck"
+      "decks/commander/skeleton_champion.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26281,7 +26186,7 @@
     "name": "Skeleton Soldier",
     "sprite": "sprites/enemy/undead/skeleton_2.atlas",
     "deck": [
-      "decks/standard/skeleton_2.dck"
+      "decks/commander/skeleton_soldier.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26418,7 +26323,7 @@
     "name": "Slivdrazi Experiment",
     "sprite": "sprites/enemy/aberration/sliverexperiment.atlas",
     "deck": [
-      "decks/standard/sliver_slivdrazi.dck"
+      "decks/commander/slivdrazi_experiment.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -26467,7 +26372,7 @@
     "name": "Sliver",
     "sprite": "sprites/enemy/aberration/sliver.atlas",
     "deck": [
-      "decks/standard/sliver.json"
+      "decks/commander/sliver.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26559,7 +26464,7 @@
     "nameOverride": "Black Sliver",
     "sprite": "sprites/enemy/aberration/sliver_black.atlas",
     "deck": [
-      "decks/standard/sliver_black.dck"
+      "decks/commander/sliver_black.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26614,7 +26519,7 @@
     "nameOverride": "Blue Sliver",
     "sprite": "sprites/enemy/aberration/sliver_blue.atlas",
     "deck": [
-      "decks/standard/sliver_blue.dck"
+      "decks/commander/sliver_blue.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26669,7 +26574,7 @@
     "nameOverride": "Green Sliver",
     "sprite": "sprites/enemy/aberration/sliver_green.atlas",
     "deck": [
-      "decks/standard/sliver_green.dck"
+      "decks/commander/sliver_green.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26724,7 +26629,7 @@
     "nameOverride": "Red Sliver",
     "sprite": "sprites/enemy/aberration/sliver_red.atlas",
     "deck": [
-      "decks/standard/sliver_red.dck"
+      "decks/commander/sliver_red.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26779,7 +26684,7 @@
     "nameOverride": "White Sliver",
     "sprite": "sprites/enemy/aberration/sliver_white.atlas",
     "deck": [
-      "decks/standard/sliver_white.dck"
+      "decks/commander/sliver_white.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -26930,7 +26835,7 @@
     "name": "Snail",
     "sprite": "sprites/enemy/beast/insect/snail.atlas",
     "deck": [
-      "decks/standard/slug.dck"
+      "decks/commander/snail.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -26965,7 +26870,7 @@
     "name": "Snake",
     "sprite": "sprites/enemy/beast/reptile/big_snake.atlas",
     "deck": [
-      "decks/standard/snake.json"
+      "decks/commander/snake.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -27049,7 +26954,7 @@
     "name": "Snow Wizard",
     "sprite": "sprites/enemy/humanoid/human/wizard/simic_wiz.atlas",
     "deck": [
-      "decks/standard/simicwizard_snow.dck"
+      "decks/commander/snow_wizard.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -27197,7 +27102,7 @@
     "name": "Sphinx",
     "sprite": "sprites/enemy/monstrosity/androsphinx.atlas",
     "deck": [
-      "decks/standard/sphinx amonkhet.dck"
+      "decks/commander/sphinx.dck"
     ],
     "ai": "",
     "flying": true,
@@ -27250,7 +27155,7 @@
     "name": "Spider",
     "sprite": "sprites/enemy/beast/arachnid/spider_black.atlas",
     "deck": [
-      "decks/standard/spider.json"
+      "decks/commander/spider.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -27335,7 +27240,7 @@
     "name": "Spiked Ravager",
     "sprite": "sprites/enemy/fiend/spikedravager.atlas",
     "deck": [
-      "decks/standard/demon_demonicpact.dck"
+      "decks/commander/spiked_ravager.dck"
     ],
     "ai": "",
     "flying": true,
@@ -27402,7 +27307,7 @@
     "name": "Spirit",
     "sprite": "sprites/enemy/undead/ghost_3.atlas",
     "deck": [
-      "decks/standard/spirit.dck"
+      "decks/commander/spirit.dck"
     ],
     "ai": "",
     "flying": true,
@@ -27459,7 +27364,7 @@
     "name": "Squirrel",
     "sprite": "sprites/enemy/beast/smallmammals/squirrel.atlas",
     "deck": [
-      "decks/standard/squirrel.dck"
+      "decks/commander/squirrel.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -27510,7 +27415,7 @@
     "name": "Stegosaurus",
     "sprite": "sprites/enemy/beast/dinosaur/dinosaur_stegosaurus.atlas",
     "deck": [
-      "decks/standard/dinosaur_gruul_etali.dck"
+      "decks/commander/stegosaurus.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -27583,7 +27488,7 @@
     "name": "Storm Titan",
     "sprite": "sprites/enemy/giant/stormtitan.atlas",
     "deck": [
-      "decks/standard/stormtitan.dck"
+      "decks/commander/storm_titan.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -27643,10 +27548,7 @@
     "name": "Stray Cat",
     "sprite": "sprites/enemy/beast/cat/cat.atlas",
     "deck": [
-      "decks/standard/cat_greenblack.dck",
-      "decks/standard/straycat.dck",
-      "decks/standard/cat_greenwhite.dck",
-      "decks/standard/cat_greenwhite2.dck"
+      "decks/commander/stray_cat.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -27707,7 +27609,7 @@
     "name": "Sun Giant",
     "sprite": "sprites/enemy/giant/ascendedtitan.atlas",
     "deck": [
-      "decks/standard/sun titan.dck"
+      "decks/commander/sun_giant.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -27775,7 +27677,7 @@
     "name": "Sunmare",
     "sprite": "sprites/enemy/beast/horse/horsearabian.atlas",
     "deck": [
-      "decks/standard/horse.dck"
+      "decks/commander/sunmare.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -27832,7 +27734,7 @@
     "name": "Supreme Elemental",
     "sprite": "sprites/enemy/elemental/magicelemental.atlas",
     "deck": [
-      "decks/standard/supremeelemental.dck"
+      "decks/commander/supreme_elemental.dck"
     ],
     "ai": "",
     "flying": true,
@@ -27893,7 +27795,7 @@
     "name": "Swamp Troll",
     "sprite": "sprites/enemy/giant/swamptroll.atlas",
     "deck": [
-      "decks/standard/swamptroll.dck"
+      "decks/commander/swamp_troll.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -27992,7 +27894,7 @@
     "name": "Symbiote",
     "sprite": "sprites/enemy/monstrosity/basilisk_3.atlas",
     "deck": [
-      "decks/standard/symbiote.dck"
+      "decks/commander/symbiote.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -28078,7 +27980,7 @@
     "name": "Tarkir Djinn",
     "sprite": "sprites/enemy/elemental/djinn_2.atlas",
     "deck": [
-      "decks/standard/djinn_tarkir.dck"
+      "decks/commander/tarkir_djinn.dck"
     ],
     "ai": "",
     "flying": true,
@@ -28479,7 +28381,7 @@
     "name": "Tiger",
     "sprite": "sprites/enemy/beast/cat/tiger.atlas",
     "deck": [
-      "decks/standard/tiger.dck"
+      "decks/commander/tiger.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -28540,7 +28442,7 @@
     "name": "Tomb Guardian",
     "sprite": "sprites/enemy/undead/tombguardian.atlas",
     "deck": [
-      "decks/standard/tombguardian.dck"
+      "decks/commander/tomb_guardian.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -28683,7 +28585,7 @@
     "name": "Treefolk",
     "sprite": "sprites/enemy/plant/treant.atlas",
     "deck": [
-      "decks/standard/treefolk.json"
+      "decks/commander/treefolk.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -28740,7 +28642,7 @@
     "name": "Treefolk Elite",
     "sprite": "sprites/enemy/plant/treant_large.atlas",
     "deck": [
-      "decks/standard/treefolkelite.dck"
+      "decks/commander/treefolk_elite.dck"
     ],
     "spawnRate": 1,
     "difficulty": 0.2,
@@ -28823,7 +28725,7 @@
     "name": "Treefolk Guardian",
     "sprite": "sprites/enemy/plant/treant_2.atlas",
     "deck": [
-      "decks/standard/treefolk.dck"
+      "decks/commander/treefolk_guardian.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -28899,7 +28801,7 @@
     "name": "Triceratops",
     "sprite": "sprites/enemy/beast/dinosaur/dinosaur_triceratops.atlas",
     "deck": [
-      "decks/standard/dinosaur_gw_ramp.dck"
+      "decks/commander/triceratops.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -28971,7 +28873,7 @@
     "name": "Troll",
     "sprite": "sprites/enemy/giant/troll.atlas",
     "deck": [
-      "decks/standard/troll.json"
+      "decks/commander/troll.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29047,7 +28949,7 @@
     "name": "Turtle",
     "sprite": "sprites/enemy/beast/reptile/turtle.atlas",
     "deck": [
-      "decks/standard/turtle.json"
+      "decks/commander/turtle.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29111,7 +29013,7 @@
     "name": "Undead Goblin",
     "sprite": "sprites/enemy/undead/goblinzombie.atlas",
     "deck": [
-      "decks/standard/monobgoblins.dck"
+      "decks/commander/undead_goblin.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29184,7 +29086,7 @@
     "name": "Undead Roamer",
     "sprite": "sprites/enemy/undead/undeadroamer.atlas",
     "deck": [
-      "decks/standard/undeadroamer.dck"
+      "decks/commander/undead_roamer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29236,7 +29138,7 @@
     "name": "Undead Shuffler",
     "sprite": "sprites/enemy/undead/undeadshuffler.atlas",
     "deck": [
-      "decks/standard/undeadshuffler.dck"
+      "decks/commander/undead_shuffler.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29310,7 +29212,7 @@
     "name": "Unholy Knight",
     "sprite": "sprites/enemy/undead/deathknightidle.atlas",
     "deck": [
-      "decks/standard/unholyknight.dck"
+      "decks/commander/unholy_knight.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29386,7 +29288,7 @@
     "name": "Unholy Skull",
     "sprite": "sprites/enemy/undead/unholyskull.atlas",
     "deck": [
-      "decks/standard/unholyskull.dck"
+      "decks/commander/unholy_skull.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29443,7 +29345,7 @@
     "name": "Unraveling Crawler",
     "sprite": "sprites/enemy/undead/unravelingcrawler.atlas",
     "deck": [
-      "decks/standard/unravelingcrawler.dck"
+      "decks/commander/unraveling_crawler.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29657,7 +29559,7 @@
     "name": "Vampire",
     "sprite": "sprites/enemy/undead/vampire.atlas",
     "deck": [
-      "decks/standard/vampire.dck"
+      "decks/commander/vampire.dck"
     ],
     "ai": "",
     "flying": true,
@@ -29697,7 +29599,7 @@
     "name": "Vampire Lord",
     "sprite": "sprites/enemy/undead/vampire_3.atlas",
     "deck": [
-      "decks/standard/vampire_blood_token_fly.dck"
+      "decks/commander/vampire_lord.dck"
     ],
     "ai": "",
     "flying": true,
@@ -29730,7 +29632,7 @@
     "name": "Viashino",
     "sprite": "sprites/enemy/humanoid/viashino/battler.atlas",
     "deck": [
-      "decks/standard/viashino.dck"
+      "decks/commander/viashino.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29810,7 +29712,7 @@
     "name": "Viper",
     "sprite": "sprites/enemy/beast/reptile/big_snake_2.atlas",
     "deck": [
-      "decks/standard/snake.dck"
+      "decks/commander/viper.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29875,7 +29777,7 @@
     "nameOverride": "",
     "sprite": "sprites/enemy/dragon/dragonlarge.atlas",
     "deck": [
-      "decks/standard/junddragon.dck"
+      "decks/commander/volcano_dragon.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -29952,7 +29854,7 @@
     "name": "Volcano Elemental",
     "sprite": "sprites/enemy/elemental/volcanoelemental.atlas",
     "deck": [
-      "decks/standard/br_elemental.dck"
+      "decks/commander/volcano_elemental.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -30141,7 +30043,7 @@
     "name": "Vulture",
     "sprite": "sprites/enemy/beast/bird/vulture.atlas",
     "deck": [
-      "decks/standard/vulture.dck"
+      "decks/commander/vulture.dck"
     ],
     "ai": "",
     "flying": true,
@@ -30194,7 +30096,7 @@
     "name": "Walking Brain",
     "sprite": "sprites/enemy/aberration/walkingbrain.atlas",
     "deck": [
-      "decks/standard/walkingbrain.dck"
+      "decks/commander/walking_brain.dck"
     ],
     "ai": "",
     "spawnRate": 0.3,
@@ -30353,7 +30255,7 @@
     "name": "Wandering Giant",
     "sprite": "sprites/enemy/giant/wanderinggiant.atlas",
     "deck": [
-      "decks/standard/wanderinggiant.dck"
+      "decks/commander/wandering_giant.dck"
     ],
     "ai": "",
     "spawnRate": 0.8,
@@ -30420,7 +30322,7 @@
     "name": "Wandering Treefolk",
     "sprite": "sprites/enemy/plant/treant_2.atlas",
     "deck": [
-      "decks/standard/wanderingtreefolk.dck"
+      "decks/commander/wandering_treefolk.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -30454,7 +30356,7 @@
     "nameOverride": "Desert Warrior",
     "sprite": "sprites/enemy/humanoid/human/warrior/warrior.atlas",
     "deck": [
-      "decks/standard/human_warrior_amonkhet.dck"
+      "decks/commander/warrior.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -30512,7 +30414,7 @@
     "name": "Wasp",
     "sprite": "sprites/enemy/beast/insect/wasp.atlas",
     "deck": [
-      "decks/standard/wasp.dck"
+      "decks/commander/wasp.dck"
     ],
     "ai": "",
     "flying": true,
@@ -30573,7 +30475,7 @@
     "name": "Water Elemental",
     "sprite": "sprites/enemy/elemental/waterelemental_3.atlas",
     "deck": [
-      "decks/standard/water_elemental.dck"
+      "decks/commander/water_elemental.dck"
     ],
     "ai": "",
     "spawnRate": 0.7,
@@ -30618,7 +30520,7 @@
     "name": "Weak Demon",
     "sprite": "sprites/enemy/fiend/demon_4.atlas",
     "deck": [
-      "decks/standard/weakdemon.dck"
+      "decks/commander/weak_demon.dck"
     ],
     "ai": "",
     "spawnRate": 0.5,
@@ -30650,7 +30552,7 @@
     "name": "Werebear",
     "sprite": "sprites/enemy/beast/bear/bear_large.atlas",
     "deck": [
-      "decks/standard/bearboss.dck"
+      "decks/commander/werebear.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -30723,7 +30625,7 @@
     "name": "Werewolf",
     "sprite": "sprites/enemy/fiend/hellhound.atlas",
     "deck": [
-      "decks/standard/werewolf.dck"
+      "decks/commander/werewolf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -30764,7 +30666,7 @@
     "name": "White Dwarf",
     "sprite": "sprites/enemy/humanoid/dwarf/dwarf_6.atlas",
     "deck": [
-      "decks/standard/white_dwarf.dck"
+      "decks/commander/white_dwarf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -30799,9 +30701,7 @@
     "name": "Wild Rat",
     "sprite": "sprites/enemy/beast/smallmammals/wildrat.atlas",
     "deck": [
-      "decks/standard/infectrat.dck",
-      "decks/standard/rat.json",
-      "decks/standard/ratswarm.dck"
+      "decks/commander/wild_rat.dck"
     ],
     "ai": "",
     "randomizeDeck": true,
@@ -30866,7 +30766,7 @@
     "name": "Wild-Magic Sorcerer",
     "sprite": "sprites/enemy/humanoid/viashino/dreamwalker_2.atlas",
     "deck": [
-      "decks/standard/wild-magic_sorcerer.dck"
+      "decks/commander/wild_magic_sorcerer.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -30952,7 +30852,7 @@
     "nameOverride": "Accursed Witch",
     "sprite": "sprites/enemy/humanoid/human/warlock/witchlarge.atlas",
     "deck": [
-      "decks/standard/witch.dck"
+      "decks/commander/witch.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -31011,7 +30911,7 @@
     "name": "Wolf",
     "sprite": "sprites/enemy/beast/largemammals/wolf.atlas",
     "deck": [
-      "decks/standard/wolfboss.dck"
+      "decks/commander/wolf.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -31081,7 +30981,7 @@
     "name": "Wolf Pup",
     "sprite": "sprites/enemy/beast/smallmammals/wolfcub.atlas",
     "deck": [
-      "decks/standard/wolf.json"
+      "decks/commander/wolf_pup.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -31145,7 +31045,7 @@
     "name": "Worm",
     "sprite": "sprites/enemy/beast/insect/smallworm.atlas",
     "deck": [
-      "decks/standard/worm.dck"
+      "decks/commander/worm.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -31214,7 +31114,7 @@
     "name": "Wraith",
     "sprite": "sprites/enemy/undead/wraith.atlas",
     "deck": [
-      "decks/standard/wraithswampwalk.dck"
+      "decks/commander/wraith.dck"
     ],
     "ai": "",
     "flying": true,
@@ -31276,7 +31176,7 @@
     "name": "Wurm",
     "sprite": "sprites/enemy/monstrosity/wurm.atlas",
     "deck": [
-      "decks/standard/wurm.json"
+      "decks/commander/wurm.dck"
     ],
     "ai": "reckless",
     "spawnRate": 1,
@@ -31424,7 +31324,7 @@
     "name": "Yeti",
     "sprite": "sprites/enemy/monstrosity/yeti_2.atlas",
     "deck": [
-      "decks/standard/yeti.dck"
+      "decks/commander/yeti.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -31595,7 +31495,7 @@
     "nameOverride": "Walking Zombie",
     "sprite": "sprites/enemy/undead/zombie.atlas",
     "deck": [
-      "decks/standard/zombie_black_easy.dck"
+      "decks/commander/zombie.dck"
     ],
     "ai": "",
     "spawnRate": 1,
@@ -31643,7 +31543,7 @@
     "name": "Zombie Lord",
     "sprite": "sprites/enemy/undead/lich.atlas",
     "deck": [
-      "decks/standard/zombie_black_medium.dck"
+      "decks/commander/zombie_lord.dck"
     ],
     "ai": "",
     "spawnRate": 0.7,
@@ -31689,7 +31589,7 @@
     "name": "Zombie Master",
     "sprite": "sprites/enemy/undead/lich_3.atlas",
     "deck": [
-      "decks/standard/zombie_black_hard.dck"
+      "decks/commander/zombie_master.dck"
     ],
     "ai": "",
     "spawnRate": 0.4,

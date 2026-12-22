@@ -5844,5 +5844,110 @@
         "count": 8,
         "startDate": 2021
       }]
-  }
+  },
+{
+  "name": "CommanderShopWhite",
+  "description": "The Commander's Quartermaster",
+  "spriteAtlas": "maps/tileset/buildings.atlas",
+  "sprite": "RotatingShop",
+  "overlaySprite": "Overlay6White",
+  "rewards": [
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_lands.dck"
+    },
+    {
+      "count": 2,
+      "sourceDeck": "decks/commander/shop_rocks.dck"
+    },
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_white.dck"
+    }
+  ]
+},
+{
+  "name": "CommanderShopBlue",
+  "description": "The Commander's Quartermaster",
+  "spriteAtlas": "maps/tileset/buildings.atlas",
+  "sprite": "RotatingShop",
+  "overlaySprite": "Overlay6Blue",
+  "rewards": [
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_lands.dck"
+    },
+    {
+      "count": 2,
+      "sourceDeck": "decks/commander/shop_rocks.dck"
+    },
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_blue.dck"
+    }
+  ]
+},
+{
+  "name": "CommanderShopBlack",
+  "description": "The Commander's Quartermaster",
+  "spriteAtlas": "maps/tileset/buildings.atlas",
+  "sprite": "RotatingShop",
+  "overlaySprite": "Overlay6Black",
+  "rewards": [
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_lands.dck"
+    },
+    {
+      "count": 2,
+      "sourceDeck": "decks/commander/shop_rocks.dck"
+    },
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_black.dck"
+    }
+  ]
+},
+{
+  "name": "CommanderShopRed",
+  "description": "The Commander's Quartermaster",
+  "spriteAtlas": "maps/tileset/buildings.atlas",
+  "sprite": "RotatingShop",
+  "overlaySprite": "Overlay6Red",
+  "rewards": [
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_lands.dck"
+    },
+    {
+      "count": 2,
+      "sourceDeck": "decks/commander/shop_rocks.dck"
+    },
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_red.dck"
+    }
+  ]
+},
+{
+  "name": "CommanderShopGreen",
+  "description": "The Commander's Quartermaster",
+  "spriteAtlas": "maps/tileset/buildings.atlas",
+  "sprite": "RotatingShop",
+  "overlaySprite": "Overlay6Green",
+  "rewards": [
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_lands.dck"
+    },
+    {
+      "count": 2,
+      "sourceDeck": "decks/commander/shop_rocks.dck"
+    },
+    {
+      "count": 3,
+      "sourceDeck": "decks/commander/shop_green.dck"
+    }
+  ]
+}
 ]

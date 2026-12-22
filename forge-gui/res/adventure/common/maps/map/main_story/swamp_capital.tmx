@@ -233,11 +233,8 @@
   </object>
   <object id="84" template="../../obj/shop.tx" x="456" y="194">
    <properties>
-    <property name="commonShopList" value="Enchantment6Black,Creature6Black,BlackBoosterPackShop,Instant6Black,Vampire,Zombie,Skeleton,Demon,Spiders"/>
-    <property name="mythicShopList" value="Planeswalker4Black,WUBRG,RWB,RUB,RGB,UWB,UGB,UWB,Legend4Black,PhyrexianBlack"/>
-    <property name="rareShopList" value="Artifact4Black,Land4Black,Dimir,Rakdos,Orzhov,Golgari,Vehicle2Black,Wand4Black"/>
+    <property name="commonShopList" value="CommanderShopBlack"/>
     <property name="signYOffset" type="float" value="-8"/>
-    <property name="uncommonShopList" value="Rogue4Black,Sliver4Black,Knight4Black,Multicolor8Black,Faerie,Ninja"/>
    </properties>
   </object>
   <object id="90" template="../../obj/RotatingShop.tx" type="RotatingShop" x="200" y="402">

@@ -238,11 +238,8 @@
   </object>
   <object id="67" template="../../obj/shop.tx" x="472" y="178">
    <properties>
-    <property name="commonShopList" value="Enchantment6Blue,Creature6Blue,BlueBoosterPackShop,Instant6Blue,Merfolk,Wizard"/>
-    <property name="mythicShopList" value="Planeswalker4Blue,WUBRG,RWU,RGU,UWG,RUB,UWB,UGB,Legend4Blue,PhyrexianBlue,Sphinx"/>
-    <property name="rareShopList" value="Artifact4Blue,Land4Blue,Azorius,Izzet,Simic,Dimir,Vehicle2Blue,Wand4Blue,Gods,Mutants"/>
+    <property name="commonShopList" value="CommanderShopBlue"/>
     <property name="signYOffset" type="float" value="-4"/>
-    <property name="uncommonShopList" value="Pirate4Blue,Spirit4Blue,Sliver2Blue,Rogue4Blue,Multicolor8Blue,Faerie,Ninja"/>
    </properties>
   </object>
   <object id="68" template="../../obj/RotatingShop.tx" x="574" y="471">
