@@ -1,69 +1,70 @@
 [metadata]
-Name=Black Golem - Urza, Lord High Artificer (T2)
+Name=Black Golem - Armix, Filigree Thrasher (T2)
 [Commander]
-1 Urza, Lord High Artificer
+1 Armix, Filigree Thrasher
 [Main]
+1 Beacon of Unrest
+1 Blood Money
+1 Charcoal Diamond
+1 Cranial Plating
+1 Deadly Derision
+1 Disciple of the Vault
+1 Geth, Lord of the Vault
 1 God-Pharaoh's Gift
+1 Herald of Anguish
 1 Meteor Golem
-1 Reaver Titan
-1 Golem Artisan
-1 Relic Golem
-1 Hoverstone Pilgrim
+1 Gravestone Strider
+1 Thran Golem
+1 Ichorplate Golem
+1 Rusting Golem
 1 Mirror Golem
-1 Golden Guardian
-1 Oxidda Golem
 1 Darksteel Sentinel
 1 Crumbling Colossus
-1 Gravestone Strider
 1 Guardians of Meletis
-1 Lodestone Golem
+1 Golem Artisan
+1 Lumbering Laundry
+1 Clay Revenant
+1 Walking Bulwark
 1 Clay Golem
-1 Awakened Amalgam
 1 Crystal Golem
-1 Will-Forged Golem
-1 Voltaic Construct
+1 Soultether Golem
 1 Bottle Golems
-1 Tomb Trawler
 1 Chronomaton
-1 Rusted Sentinel
-1 Pillar of War
-1 Watcher of the Wayside
-1 Battered Golem
-1 Hollow Warrior
-1 Epitaph Golem
-1 Sky Diamond
+1 Transguild Courier
+1 Murder
 1 Prismatic Lens
-1 Negate
-1 Sage of Days
-1 Exultant Cultist
-1 Furtive Homunculus
-1 Etherium Spinner
-1 Jeering Homunculus
-1 Mocking Sprite
-1 Foraging Wickermaw
-1 Soratami Cloudskater
-1 Coastal Bulwark
-1 Skyclave Sentinel
-1 Fogwalker
-1 Pierce Strider
-1 Baithook Angler
-1 Jangling Automaton
-1 Kathari Screecher
-1 Phantom Beast
-1 Custodian of the Trove
-1 Biblioplex Tomekeeper
-1 Infiltrator il-Kor
-1 Whirlwind Adept
-1 Elgaud Shieldmate
-1 Frilled Cave-Wurm
-1 Wizard Mentor
-1 Voda Sea Scavenger
-1 Warden of Evos Isle
-1 Lumengrid Warden
-1 Voidmage Apprentice
-1 Alchemax Slayer-Bots
-1 Cephalid Sage
-1 Jhoira's Timebug
+1 Sign in Blood
+1 Nightscape Familiar
+1 Brass Gnat
+1 Campus Guide
+1 Adventurous Eater
+1 Scorn Effigy
+1 Suntouched Myr
+1 Foul Imp
+1 Hound of the Farbogs
+1 Beamsaw Prospector
+1 Douser of Lights
+1 Whispergear Sneak
+1 Hovermyr
+1 Aetherjacket
+1 Koma's Faithful
+1 Pilgrim's Eye
+1 Sheoldred's Headcleaver
+1 Stingblade Assassin
+1 Razorgrass Screen
+1 Battlefly Swarm
+1 Nadier's Nightblade
+1 Sootfeather Flock
+1 Excavated Wall
+1 Pit Keeper
+1 Olivia's Dragoon
+1 Spitting Sliver
+1 Barrow Ghoul
+1 Rot-Tide Gargantua
+1 Snapsail Glider
+1 Disciple of Malice
+1 Fear of Lost Teeth
 1 Darksteel Citadel
 1 Mishra's Factory
-36 Island
+1 Vault of Whispers
+35 Swamp

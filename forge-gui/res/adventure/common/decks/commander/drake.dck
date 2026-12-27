@@ -1,19 +1,26 @@
 [metadata]
-Name=Drake - Talrand, Sky Summoner (T2)
+Name=Drake - Lozhan, Dragons' Legacy (T2)
 [Commander]
-1 Talrand, Sky Summoner
+1 Lozhan, Dragons' Legacy
 [Main]
+1 Abrade
 1 Alandra, Sky Dreamer
 1 Careful Study
+1 Crackling Drake
+1 Enigma Drake
+1 Faithless Looting
 1 Force Away
 1 Reconnaissance Mission
+1 Talrand, Sky Summoner
 1 Train of Thought
 1 Vision Skeins
 1 Compulsive Research
+1 Izzet Charm
 1 Brainstorm
 1 Preordain
 1 Windstorm Drake
 1 Loyal Drake
+1 Sabertooth Wyvern
 1 Drake Hatchling
 1 Wormfang Drake
 1 Spiketail Drake
@@ -24,13 +31,6 @@ Name=Drake - Talrand, Sky Summoner (T2)
 1 Snapping Drake
 1 Wind Drake
 1 Azure Drake
-1 Quicksilver Fisher
-1 Aerial Guide
-1 Sapphire Drake
-1 Swiftgear Drake
-1 Pteramander
-1 Gilded Drake
-1 Skywinder Drake
 1 Divination
 1 Sky Diamond
 1 Essence Scatter
@@ -39,31 +39,37 @@ Name=Drake - Talrand, Sky Summoner (T2)
 1 Prismatic Lens
 1 Negate
 1 Ponder
-1 Silver Raven
-1 Alloy Myr
-1 Daring Thunder-Thief
-1 Training Drone
-1 Drowner Initiate
-1 Sea Snidd
-1 Marching Duodrone
-1 Foul Watcher
-1 Patchwork Gnomes
-1 Arcbound Worker
-1 Magic Pot
-1 Passwall Adept
-1 Cephalid Looter
-1 Afterthought Sentry
-1 Field Creeper
-1 Vigean Graftmage
-1 Etherium Sculptor
-1 Nimbleclaw Adept
-1 Eidolon of Philosophy
-1 Stone Retrieval Unit
-1 Augury Owl
-1 Cloudsculpt Technician
-1 Frost Raptor
-1 Soldevi Steam Beast
-1 Hekma Sentinels
+1 Ironclaw Orcs
+1 Insufferable Balladeer
+1 Sabertooth Outrider
+1 Lowland Oaf
+1 HYDRA Assault Robot
+1 Cogwork Librarian
+1 Excavated Wall
+1 Wishful Merfolk
+1 Frogmite
+1 Lavakin Brawler
+1 Stirring Bard
+1 Tidepool Turtle
+1 Interstellar Effigy
+1 Neurok Invisimancer
+1 Frenzied Goblin
+1 Cultivator Drone
+1 Valor Singer
+1 Vigilant Drake
+1 Seven Dwarves
+1 Skywatcher Adept
+1 Thriving Skyclaw
+1 Oraxid
+1 Prickly Marmoset
+1 Goblin Heelcutter
+1 Scrapwork Mutt
+1 Frostboil Snarl
 1 Haunted Fengraf
-1 Scalding Tarn
-36 Island
+1 Swiftwater Cliffs
+1 Temple of Epiphany
+1 Wandering Fumarole
+1 Steam Vents
+1 Stormcarved Coast
+20 Island
+11 Mountain

@@ -1,10 +1,24 @@
 [metadata]
-Name=Hermit Crab - Charix, the Raging Isle (T2)
+Name=Hermit Crab - Arixmethes, Slumbering Isle (T2)
 [Commander]
-1 Charix, the Raging Isle
+1 Arixmethes, Slumbering Isle
 [Main]
+1 Arwen, Weaver of Hope
+1 Court of Garenbrig
+1 Crabapple Cohort
+1 Edric, Spymaster of Trest
+1 Elvish Mystic
+1 Ezuri, Claw of Progress
+1 Fathom Mage
+1 Forgotten Ancient
+1 Gyre Sage
+1 Invigorating Surge
+1 Rishkar, Peema Renegade
+1 Scuttlegator
+1 Sharktocrab
 1 Steady Progress
-1 The Ozolith
+1 Trygon Predator
+1 Unnatural Restoration
 1 Hightide Hermit
 1 Hedron Crab
 1 Wormfang Crab
@@ -13,55 +27,44 @@ Name=Hermit Crab - Charix, the Raging Isle (T2)
 1 Gilded Scuttler
 1 Skitter Eel
 1 Iceberg Cancrix
-1 Mirelurk Queen
 1 Armored Cancrix
 1 Ancient Crab
 1 Wishcoin Crab
-1 Chromeshell Crab
-1 Skittering Crustacean
-1 Salvage Scuttler
-1 Crustacean Commando
-1 Fortress Crab
-1 King Crab
-1 Oraxid
-1 Canyon Crab
-1 Giant Crab
-1 Crystacean
-1 Ruric Thar, Biomagus
-1 Jwari Scuttler
-1 Purple-Crystal Crab
-1 Ruin Crab
+1 Shambleshark
+1 Sakura-Tribe Elder
+1 Beast Within
 1 Fact or Fiction
 1 Wayfarer's Bauble
 1 Preordain
 1 Opt
-1 Naga Oracle
-1 Spined Thopter
-1 Corpse Cur
-1 Seacoast Drake
-1 Spring Splasher
-1 Crossroads Candleguide
-1 Component Collector
-1 Prismwake Merrow
-1 River Herald Scout
-1 Arctic Merfolk
-1 Halo Hopper
-1 Cruel Witness
-1 Blockade Runner
-1 Soliton
-1 Trove Tracker
-1 Wayward Soul
-1 Ithilien Kingfisher
-1 Daring Thunder-Thief
-1 Floodtide Serpent
-1 Umara Entangler
-1 Didact Echo
-1 Neurok Invisimancer
-1 Talas Lookout
-1 Lightshell Duo
-1 School of Piranha
-1 Murk Strider
-1 Beetle, Legacy Criminal
-1 Sidisi's Faithful
-1 Aven Fleetwing
-38 Island
+1 Land Leeches
+1 Screeching Drake
+1 Menagerie Liberator
+1 Vedalken Blademaster
+1 Looter il-Kor
+1 Draugr Thought-Thief
+1 A.I.M. Scientists
+1 Dispersal Technician
+1 Secret Door
+1 Ringwarden Owl
+1 Ink Dissolver
+1 Retrieval Agent
+1 Ferocious Pup
+1 Saruli Gatekeepers
+1 Breaching Hippocamp
+1 Vine Trellis
+1 Jukai Messenger
+1 Soratami Mirror-Guard
+1 Migratory Greathorn
+1 Sandbar Merfolk
+1 Survivor of the Unseen
+1 Nylea's Forerunner
+1 Llanowar Elves
+1 Cloudreader Sphinx
+1 Floodbringer
+1 Strix Lookout
+1 Advanced Stitchwing
+1 Simic Growth Chamber
+1 Simic Guildgate
+21 Island
+15 Forest

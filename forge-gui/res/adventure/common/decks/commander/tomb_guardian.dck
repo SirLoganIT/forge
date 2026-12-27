@@ -1,68 +1,74 @@
 [metadata]
-Name=Tomb Guardian - Wilhelt, the Rotcleaver (T2)
+Name=Tomb Guardian - Tuya Bearclaw (T2)
 [Commander]
-1 Wilhelt, the Rotcleaver
+1 Tuya Bearclaw
 [Main]
-1 Duskhunter Bat
-1 Bloodrage Vampire
-1 Vampire Outcasts
-1 Sidisi, Regent of the Mire
-1 Viscera Dragger
-1 Frankenstein's Monster
-1 Rottenheart Ghoul
-1 Dross Prowler
-1 Zombie Assassin
-1 Corpse Augur
-1 Stitchwing Skaab
-1 Phyrexian Ghoul
-1 Phyrexian Delver
-1 Ragamuffyn
-1 Dauthi Ghoul
-1 Possessed Skaab
-1 Walking Corpse
-1 Rotcrown Ghoul
-1 Gloomdrifter
-1 Blood Scrivener
-1 Frightshroud Courier
-1 Raul, Trouble Shooter
-1 Hate Weaver
-1 Geralf's Messenger
-1 Rank Officer
-1 Thraben Foulbloods
-1 Vedalken Ghoul
-1 Wretched Anurid
-1 Read the Bones
-1 Opt
-1 Cancel
-1 Divination
-1 Essence Scatter
-1 Infernal Grasp
-1 Salvaged Manaworker
-1 Quicksilver Fisher
-1 Wizard Replica
-1 Seeker of Insight
-1 Callous Inspector
-1 Delver of Secrets
-1 Wormfang Drake
-1 Chasm Drake
-1 Persistent Specimen
-1 Component Collector
-1 Scarecrow Guide
-1 Roxxon Brutes
-1 Dreamwinder
-1 Unhallowed Phalanx
-1 Marauding Boneslasher
-1 Mortician Beetle
-1 Dream Thief
-1 Clockwork Gnomes
-1 Mystic Skyfish
-1 Cutthroat Contender
-1 Merfolk Traders
-1 Ruthless Ripper
-1 Textbook Tabulator
-1 Cloud Elemental
-1 Vermin Gorger
-1 Sterling Hound
-1 Ghoulraiser
-24 Swamp
-14 Island
+1 Skarrgan Pit-Skulk
+1 Smash to Smithereens
+1 First Volley
+1 Bogardan Lancer
+1 Scab-Clan Mauler
+1 Kyren Sniper
+1 Blood Ogre
+1 Bloodscale Prowler
+1 Lurking Crocodile
+1 Honden of Infinite Rage
+1 Rumbling Slum
+1 Rabble-Rouser
+1 Gorehorn Minotaurs
+1 Chandra's Outrage
+1 Melt Terrain
+1 Ghor-Clan Savage
+1 Battering Wurm
+1 Carnage Wurm
+1 Monster Mashup
+1 Slavering Nulls
+1 Glowing One
+1 Ahn-Crop Invader
+1 Walking Sarcophagus
+1 Invading Manticore
+1 Dreadhorde Twins
+1 Grim Initiate
+1 Frontline Devastator
+1 Manticore Eternal
+1 Moss Diamond
+1 Shock
+1 Krosan Grip
+1 Beast Within
+1 Balduvian Barbarians
+1 Kessig Recluse
+1 Rescue Leopard
+1 Snapping Gnarlid
+1 Dwarven Grunt
+1 Lys Alana Huntmaster
+1 Quakefoot Cyclops
+1 Lys Alana Informant
+1 Spellgorger Barbarian
+1 Barbary Apes
+1 Slaughterhorn
+1 Goblin Assailant
+1 Tangle Hulk
+1 Frostweb Spider
+1 Viashino Sandsprinter
+1 Orcish Bloodpainter
+1 Canopy Baloth
+1 Apprentice Sharpshooter
+1 Treefolk Mystic
+1 Grand Ball Guest
+1 Capital Guard
+1 Merchant of the Vale
+1 Dripping-Tongue Zubera
+1 Garruk's Companion
+1 Garenbrig Squire
+1 Taxi Driver
+1 Feral Maaka
+1 Penregon Strongbull
+1 Whiptail Moloch
+1 Badlands
+1 Bayou
+1 Taiga
+1 Blood Crypt
+1 Overgrown Tomb
+1 Stomping Ground
+19 Mountain
+13 Forest

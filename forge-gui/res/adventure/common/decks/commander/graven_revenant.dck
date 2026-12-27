@@ -1,68 +1,72 @@
 [metadata]
-Name=Graven Revenant - Gisa, Glorious Resurrector (T2)
+Name=Graven Revenant - Dralnu, Lich Lord (T2)
 [Commander]
-1 Gisa, Glorious Resurrector
+1 Dralnu, Lich Lord
 [Main]
 1 Agadeem's Awakening
 1 Animate Dead
+1 Distant Melody
 1 Feral Ghoul
 1 Festering Goblin
 1 Foulmire Knight
+1 Geralf's Masterpiece
 1 Geralf's Messenger
-1 Ghoulcaller Gisa
-1 Gisa, the Hellraiser
+1 Geralf's Mindcrusher
+1 Geralf, the Fleshwright
 1 Go for the Throat
 1 Graf Harvest
+1 Opt
 1 Overwhelming Remorse
-1 Rotting Regisaur
+1 Raul, Trouble Shooter
+1 Rise from the Tides
+1 Thought Scour
 1 Village Rites
-1 Scavenging Ghoul
-1 Shambling Ghoul
-1 Project Deathlok Soldier
-1 Putrid Cyclops
-1 Phyrexian Reaper
-1 Waning Wurm
-1 Ragamuffyn
-1 Maggot Carrier
-1 Carrion Howler
-1 Gnawing Zombie
-1 Hundred-Battle Veteran
-1 Crypt Creeper
-1 Loyal Subordinate
-1 Walking Sarcophagus
-1 Viscera Dragger
-1 Wayfarer's Bauble
-1 Night's Whisper
+1 Screeching Skaab
+1 Makeshift Mauler
+1 Vodalian Zombie
+1 Phyrexian Scuta
+1 A-Stitched Assistant
+1 Bog Raiders
+1 Contagious Nim
+1 Hunted Ghoul
+1 Desiccated Naga
+1 Sepulcher Ghoul
+1 Divination
 1 Sign in Blood
-1 Common Crook
-1 Herald of Hadar
-1 Mage Tower Referee
-1 Grim Roustabout
-1 Mindlash Sliver
-1 Sparring Construct
-1 Dirtwater Wraith
-1 Arcbound Bruiser
-1 Gray Merchant of Asphodel
-1 Baleful Eidolon
-1 Vault Skirge
-1 Keeper of the Quiet Hour
-1 Carrion Beetles
-1 Infectious Horror
-1 Whispering Shade
-1 Hoar Shade
-1 Scourge of the Undercity
-1 Perilous Shadow
-1 Urborg Panther
-1 Ashen-Skin Zubera
-1 Delta Bloodflies
-1 Spined Basher
-1 Voracious Vampire
-1 Whipstitched Zombie
-1 Ghastly Gloomhunter
-1 Skeleton Archer
-1 Mindless Null
-1 Grapeshot Catapult
-1 Primal Clay
-1 Myr Quadropod
+1 Prismatic Lens
+1 Wayfarer's Bauble
+1 Wayward Soul
+1 Steelclad Spirit
+1 Sibsig Appraiser
+1 Skywarp Skaab
+1 Dewdrop Spy
+1 Okiba-Gang Shinobi
+1 Novice Occultist
+1 Zephyr Winder
+1 Night Market Guard
+1 Augmenting Automaton
+1 Dream Fighter
+1 Faerie Seer
+1 Dragoon's Wyvern
+1 Creeping Bloodsucker
+1 Young Wei Recruits
+1 Lumengrid Drake
+1 Faerie Snoop
+1 Clay Revenant
+1 Keeper of the Lens
+1 Liliana's Elite
+1 Mind Raker
+1 Mothdust Changeling
+1 Steel Wall
+1 Queen of Ice
+1 Chrome Cat
+1 Duskwalker
+1 Gleaming Barrier
+1 Kolinahr Priest
+1 Driver of the Dead
 1 Crypt of Agadeem
-37 Swamp
+1 Dimir Aqueduct
+1 Soured Springs
+1 Submerged Boneyard
+18 Swamp
+16 Island
